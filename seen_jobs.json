@@ -1,9 +1,9 @@
 {
  "last": {
-  "remotive:cloud": 1796302129.6665664,
-  "remotive:devops": 1796302129.6220894,
-  "remotive:sre": 1796302129.7125082,
-  "wwr": 1796302129.5815718
+  "remotive:cloud": 1796372039.1527784,
+  "remotive:devops": 1796372039.106032,
+  "remotive:sre": 1796372039.1946929,
+  "wwr": 1796372038.9182227
  },
  "seen": {
   "https://job-boards.greenhouse.io/canonical/jobs/5370815": "2026-10-24",
@@ -11,6 +11,8 @@
   "https://job-boards.greenhouse.io/canonical/jobs/6707669": "2026-10-24",
   "https://job-boards.greenhouse.io/canonical/jobs/8249005": "2026-10-24",
   "https://job-boards.greenhouse.io/canonical/jobs/8379825": "2026-11-16",
-  "https://job-boards.greenhouse.io/dept/jobs/8365231": "2026-11-10"
+  "https://job-boards.greenhouse.io/dept/jobs/8365231": "2026-11-10",
+  "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-argentina": "2026-12-04",
+  "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-brazil": "2026-12-04"
  }
 }
