@@ -2,8 +2,13 @@ name: job-bot
 
 on:
     schedule:
-        - cron: "*/15 * * * *" # every 15 min (GitHub may delay runs a few minutes)
-    workflow_dispatch: # lets you run it manually from the Actions tab
+        - cron: "*/30 * * * *" # every 30 min (GitHub may delay runs)
+    workflow_dispatch:
+        inputs:
+            diagnose:
+                description: "Dry run: print the funnel and upload diagnostics.json (no messages, no state changes)"
+                type: boolean
+                default: false
 
 permissions:
     contents: write # needed to commit seen_jobs.json back
@@ -15,6 +20,7 @@ concurrency:
 jobs:
     run:
         runs-on: ubuntu-latest
+        timeout-minutes: 30
         steps:
             - uses: actions/checkout@v4
 
@@ -25,15 +31,32 @@ jobs:
 
             - run: pip install -r requirements.txt
 
+            - run: python -m unittest discover -s tests # cheap safety net: never run a broken filter
+
             - name: Run bot
               env:
                   TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
                   TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-              run: python job_bot.py
+                  DIAGNOSE: ${{ github.event.inputs.diagnose }}
+              run: |
+                  if [ "$DIAGNOSE" = "true" ]; then
+                    python job_bot.py --diagnose --export diagnostics.json
+                  else
+                    python job_bot.py
+                  fi
 
+            - name: Upload diagnostics
+              if: ${{ github.event.inputs.diagnose == 'true' }}
+              uses: actions/upload-artifact@v4
+              with:
+                  name: diagnostics
+                  path: diagnostics.json
+
+            # Runs even if delivery failed: the queue of undelivered jobs must be saved so they are retried.
             - name: Save state
+              if: ${{ always() && github.event.inputs.diagnose != 'true' }}
               run: |
                   git config user.name "job-bot"
                   git config user.email "job-bot@users.noreply.github.com"
                   git add seen_jobs.json
-                  git diff --cached --quiet || (git commit -m "update seen jobs" && git push)
+                  git diff --cached --quiet || (git commit -m "update job state" && git pull --rebase -q && git push)

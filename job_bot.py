@@ -1,234 +1,284 @@
-"""Internship funnel bot: polls job sources, filters, sends new matches to Telegram."""
+"""Internship / entry-level job bot.
 
-import datetime
+    python job_bot.py                       # normal run: fetch, evaluate, queue, deliver, save state
+    python job_bot.py --diagnose            # dry run: show exactly where jobs are lost (no messages, no state changes)
+    python job_bot.py --diagnose --show rejected_location --limit 40
+    python job_bot.py --diagnose --export diagnostics.json
+
+Every fetched job ends in exactly ONE outcome: already_seen, rejected_location, rejected_level,
+rejected_role, accepted, manual_review, deferred (description not fetched yet) or invalid_job.
+Rejection is attributed to the first failing check in the order role -> level -> location; the
+independent counts (each check on its own) are printed as well, so an over-strict check is visible.
+"""
+import argparse
 import json
 import os
-import re
+import sys
 import time
-import xml.etree.ElementTree as ET
+from collections import Counter, defaultdict
+from dataclasses import dataclass
 from pathlib import Path
 
-import requests
+import matching
+from matching import (ACCEPTED, ALREADY_SEEN, DEFERRED, INVALID, MANUAL, OUTCOMES, REJECTED_LEVEL, REJECTED_LOCATION,
+                      REJECTED_ROLE, RULES_VERSION, evaluate_job)
+from notify import ConsoleNotifier, NotificationError, TelegramNotifier
+from sources import build_sources
+from state import State
 
 ROOT = Path(__file__).parent
-STATE_FILE = ROOT / "seen_jobs.json"
-CFG = json.loads((ROOT / "companies.json").read_text())
-HEADERS = {"User-Agent": "job-bot/1.0 (personal use)"}
-MAX_MESSAGES = 30  # per run, avoids spam on first run
-
-# ---------- FILTERS (edit these) ----------
-LEVEL = re.compile(
-    r"\b(intern|internship|trainee|junior|graduate|entry[- ]level|working student|apprentice|student|early career|new grad)\b",
-    re.I,
-)
-ROLE = re.compile(
-    r"devops|cloud|sre|site reliability|platform|infrastructure|sysadmin|system admin|linux|"
-    r"network|backend|back-end|software|developer|engineer|it support|security|automation",
-    re.I,
-)
-# Local (Skopje/Tetovo/Prishtina) roles often say just "DevOps Engineer" with ~1 year required.
-# For those, accept core DevOps-type titles even without a level word, unless clearly senior.
-ROLE_CORE = re.compile(
-    r"devops|sre|site reliability|cloud|infrastructure|platform|sysadmin|system admin|systems engineer",
-    re.I,
-)
-SENIOR = re.compile(
-    r"senior|sr\.?\b|lead|principal|staff|head|manager|director|architect|\biii\b|\bii\b",
-    re.I,
-)
-LOCAL = re.compile(
-    r"tetovo|skopje|prishtina|pristina|kosovo|kosova|north macedonia|macedonia", re.I
-)
-EU_REMOTE = re.compile(
-    r"europe|emea|\beu\b|worldwide|anywhere|global|north macedonia|kosovo", re.I
-)
+STATE_FILE = Path(os.environ.get("JOB_BOT_STATE", ROOT / "seen_jobs.json"))
+CONFIG_FILE = ROOT / "companies.json"
+LABELS = [(ALREADY_SEEN, "Already seen"), (REJECTED_LOCATION, "Location rejected"), (REJECTED_LEVEL, "Level rejected"),
+          (REJECTED_ROLE, "Role rejected"), (ACCEPTED, "Accepted"), (MANUAL, "Manual review"),
+          (DEFERRED, "Deferred (description not read yet)"), (INVALID, "Unusable (no URL)")]
 
 
-def classify(location, remote):
-    """Return a tag if the location is acceptable, else None."""
-    loc = (location or "").strip()
-    if LOCAL.search(loc):
-        return "📍 local (check on-site/hybrid)"
-    if remote or re.search(
-        r"remote|home[- ]?based|work from home|distributed", loc, re.I
-    ):
-        if EU_REMOTE.search(loc):
-            return "🌍 remote (EU/worldwide)"
-        if loc.lower() in ("", "remote", "anywhere"):
-            return "🌍 remote (region unclear)"
-    return None
+@dataclass
+class Options:
+    diagnose: bool = False
+    max_messages: int = 30
+    max_details: int = 150
+    no_details: bool = False
+    ignore_cache: bool = False
 
 
-# ---------- SOURCES ----------
-def get(url):
-    r = requests.get(url, headers=HEADERS, timeout=20)
-    r.raise_for_status()
-    return r
+class Diagnostics:
+    """Exactly-once accounting: every fetched job gets one outcome, and the totals must add up."""
+
+    def __init__(self):
+        self.fetched = 0
+        self.outcomes = Counter()
+        self.by_source = defaultdict(Counter)
+        self.reasons = defaultdict(Counter)
+        self.independent = Counter()   # how many evaluated jobs each check would reject on its own
+        self.overlap = Counter()
+        self.description_coverage = defaultdict(lambda: [0, 0])  # source -> [with description, total]
+        self.records = []
+        self.failed_sources = []
+        self.detail_fetches = 0
+        self.detail_failures = 0
+
+    def add(self, job, outcome, code="", reason="", failed_stages=(), evaluated=False, cached=False):
+        self.fetched += 1
+        self.outcomes[outcome] += 1
+        self.by_source[job.source][outcome] += 1
+        self.reasons[outcome][code] += 1
+        coverage = self.description_coverage[job.source]
+        coverage[1] += 1
+        coverage[0] += 1 if job.description else 0
+        if evaluated:
+            for stage in failed_stages:
+                self.independent[stage] += 1
+            if len(failed_stages) > 1:
+                self.overlap["+".join(failed_stages)] += 1
+        self.records.append({"outcome": outcome, "code": code, "reason": reason, "failed_stages": list(failed_stages),
+                             "cached": cached, "source": job.source, "company": job.company, "title": job.title,
+                             "location": job.location, "workplace_type": job.workplace_type, "url": job.url})
+
+    def check(self):
+        total = sum(self.outcomes.values())
+        if total != self.fetched:
+            raise AssertionError(f"accounting error: {total} outcomes for {self.fetched} fetched jobs")
+
+    def report(self, show_sources=True):
+        self.check()
+        lines = ["", "Funnel (every fetched job counted exactly once):", f"  {'Fetched':<36}{self.fetched:>6}"]
+        for outcome, label in LABELS:
+            if self.outcomes[outcome] or outcome in (ALREADY_SEEN, REJECTED_LOCATION, REJECTED_LEVEL, REJECTED_ROLE, ACCEPTED, MANUAL):
+                lines.append(f"  {label:<36}{self.outcomes[outcome]:>6}")
+        lines.append("  A job failing several checks is counted once, under the first failing check (role -> level -> location).")
+        if self.independent:
+            lines += ["", "Each check on its own (a job can fail more than one):"]
+            for stage in ("role", "level", "location"):
+                lines.append(f"  {stage:<10}{self.independent[stage]:>6} jobs fail this check")
+            for combo, count in self.overlap.most_common(4):
+                lines.append(f"  fail both/all of {combo}: {count}")
+        for outcome in (REJECTED_LOCATION, REJECTED_LEVEL, REJECTED_ROLE, MANUAL, DEFERRED):
+            if self.reasons[outcome]:
+                lines += ["", f"Top reasons for {outcome}:"]
+                lines += [f"  {count:>5}  {code}" for code, count in self.reasons[outcome].most_common(6)]
+        if show_sources and self.by_source:
+            lines += ["", f"{'Source':<26}{'fetched':>8}{'seen':>6}{'loc':>6}{'level':>6}{'role':>6}{'acc':>5}{'man':>5}{'defer':>6}{'desc%':>7}"]
+            for source in sorted(self.by_source):
+                c = self.by_source[source]
+                with_desc, total = self.description_coverage[source]
+                lines.append(f"{source[:25]:<26}{sum(c.values()):>8}{c[ALREADY_SEEN]:>6}{c[REJECTED_LOCATION]:>6}"
+                             f"{c[REJECTED_LEVEL]:>6}{c[REJECTED_ROLE]:>6}{c[ACCEPTED]:>5}{c[MANUAL]:>5}{c[DEFERRED]:>6}"
+                             f"{(100 * with_desc // total if total else 0):>6}%")
+        if self.detail_fetches or self.detail_failures:
+            lines.append(f"\nDescriptions downloaded this run: {self.detail_fetches} (failed: {self.detail_failures})")
+        if self.failed_sources:
+            lines.append("Sources that failed (check slugs / network): " + ", ".join(self.failed_sources))
+        return "\n".join(lines)
 
 
-def greenhouse(slug):
-    for j in get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs").json()[
-        "jobs"
-    ]:
-        yield dict(
-            title=j["title"],
-            company=slug,
-            url=j["absolute_url"],
-            location=(j.get("location") or {}).get("name", ""),
-            remote=False,
-        )
-
-
-def lever(slug):
-    for j in get(f"https://api.lever.co/v0/postings/{slug}?mode=json").json():
-        cats = j.get("categories") or {}
-        loc = ", ".join(cats.get("allLocations") or [cats.get("location", "")])
-        yield dict(
-            title=j["text"],
-            company=slug,
-            url=j["hostedUrl"],
-            location=loc,
-            remote=j.get("workplaceType") == "remote",
-        )
-
-
-def ashby(slug):
-    for j in get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}").json()[
-        "jobs"
-    ]:
-        locs = [j.get("location", "")] + [
-            s.get("location", "") if isinstance(s, dict) else str(s)
-            for s in j.get("secondaryLocations") or []
-        ]
-        yield dict(
-            title=j["title"],
-            company=slug,
-            url=j["jobUrl"],
-            location=", ".join(l for l in locs if l),
-            remote=bool(j.get("isRemote")),
-        )
-
-
-def weworkremotely():
-    root = ET.fromstring(
-        get(
-            "https://weworkremotely.com/categories/remote-devops-sysadmin-jobs.rss"
-        ).content
-    )
-    for item in root.iter("item"):
-        company, _, title = (item.findtext("title") or "").partition(": ")
-        yield dict(
-            title=title or company,
-            company=company,
-            url=item.findtext("link"),
-            location=item.findtext("region") or "Remote",
-            remote=True,
-        )
-
-
-def remotive(query):
-    for j in get(f"https://remotive.com/api/remote-jobs?search={query}").json()["jobs"]:
-        yield dict(
-            title=j["title"],
-            company=j["company_name"],
-            url=j["url"],
-            location=j.get("candidate_required_location", ""),
-            remote=True,
-        )
-
-
-# ---------- STATE / NOTIFY ----------
-def load_state():
-    if STATE_FILE.exists():
-        return json.loads(STATE_FILE.read_text())
-    return {"seen": {}, "last": {}}
-
-
-def save_state(state):
-    STATE_FILE.write_text(json.dumps(state, indent=1, sort_keys=True))
-
-
-def notify(text):
-    token, chat = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
-    if not token or not chat:
-        print(text, "\n")
-        return
-    r = requests.post(
-        f"https://api.telegram.org/bot{token}/sendMessage",
-        json={"chat_id": chat, "text": text, "disable_web_page_preview": True},
-        timeout=20,
-    )
-    r.raise_for_status()
-
-
-def main():
-    state = load_state()
-    seen, last = state["seen"], state["last"]
-
-    # (name, fetcher, min seconds between runs). Slow sources are throttled to be polite.
-    sources = []
-    for s in CFG.get("greenhouse", []):
-        sources.append((f"gh:{s}", lambda s=s: greenhouse(s), 0))
-    for s in CFG.get("lever", []):
-        sources.append((f"lever:{s}", lambda s=s: lever(s), 0))
-    for s in CFG.get("ashby", []):
-        sources.append((f"ashby:{s}", lambda s=s: ashby(s), 0))
-    sources.append(("wwr", weworkremotely, 3600))
-    for q in CFG.get("remotive_queries", []):
-        sources.append(
-            (f"remotive:{q}", lambda q=q: remotive(q), 6 * 3600)
-        )  # Remotive asks for few calls/day
-
-    found = []
-    failed = []
-    for name, fn, gap in sources:
-        if gap and time.time() - last.get(name, 0) < gap:
+def fetch_all(sources, state, diag, opts, clock=time.time):
+    fetched = []
+    for source in sources:
+        if source.gap and not opts.diagnose and clock() - state.last.get(source.name, 0) < source.gap:
             continue
         try:
-            jobs = list(fn())
-        except Exception as e:
-            print(f"[warn] {name} failed: {e}")
-            failed.append(name)
+            jobs = source.fetch()
+        except Exception as exc:
+            print(f"[warn] {source.name} failed: {type(exc).__name__}: {str(exc)[:120]}")
+            diag.failed_sources.append(source.name)
             continue
-        if gap:
-            last[name] = time.time()
-        level_ok = sum(1 for j in jobs if LEVEL.search(j["title"]))
-        print(f"[info] {name}: {len(jobs)} jobs, {level_ok} intern/junior titles")
-        for j in jobs:
-            if not j["url"] or j["url"] in seen:
-                continue
-            if os.environ.get("DEBUG") and LEVEL.search(j["title"]):
-                print(
-                    f"[debug] {j['title']} | {j['location']} | role_ok={bool(ROLE.search(j['title']))} "
-                    f"| loc={classify(j['location'], j['remote'])}"
-                )
-            title = j["title"]
-            tag = classify(j["location"], j["remote"])
-            if not tag:
-                continue
-            if LEVEL.search(title) and ROLE.search(title):
-                pass
-            elif (
-                tag.startswith("📍")
-                and ROLE_CORE.search(title)
-                and not SENIOR.search(title)
-            ):
-                tag += " | no level in title, check requirements"
-            else:
-                continue
-            found.append((tag, j))
-            seen[j["url"]] = datetime.date.today().isoformat()
+        if source.gap and not opts.diagnose:
+            state.last[source.name] = clock()
+        print(f"[info] {source.name}: {len(jobs)} jobs")
+        fetched += [(source, job) for job in jobs]
+    return fetched
 
-    for tag, j in found[:MAX_MESSAGES]:
-        notify(f"{tag}\n{j['title']} @ {j['company']}\n{j['location']}\n{j['url']}")
-    if len(found) > MAX_MESSAGES:
-        notify(f"+{len(found) - MAX_MESSAGES} more new matches (check the run log).")
 
-    if failed:
-        print("[summary] failed sources (check slugs): " + ", ".join(failed))
-    save_state(state)  # only reached if notifications succeeded
-    print(f"Done. {len(found)} new matches.")
+def process(fetched, state, opts, diag):
+    seen_this_run = set()
+    details_left = 0 if opts.no_details else opts.max_details
+    for source, job in fetched:
+        key = job.key
+        if not key:
+            diag.add(job, INVALID, "JOB_NO_URL", "posting has no URL")
+            continue
+        if key in seen_this_run:
+            diag.add(job, ALREADY_SEEN, "DUPLICATE_IN_RUN", "same posting listed twice in this run")
+            continue
+        seen_this_run.add(key)
+        if state.is_known(key):
+            state.touch(key)
+            diag.add(job, ALREADY_SEEN, "DELIVERED_OR_QUEUED", "already delivered or waiting in the queue")
+            continue
+
+        cached = None if opts.ignore_cache else state.cached_rejection(key, job.fingerprint(), RULES_VERSION)
+        if cached:
+            summary = cached["evaluation"]
+            diag.add(job, summary["outcome"], summary["primary_code"], summary["primary_reason"],
+                     summary["failed_stages"], evaluated=True, cached=True)
+            continue
+
+        if job.description is None and source.describe is None:
+            job.description = ""  # this source has no description to fetch: evaluate with what we have
+        evaluation = evaluate_job(job)
+        if evaluation.outcome == DEFERRED and source.describe is not None and details_left > 0:
+            try:
+                job.description = source.describe(job) or ""
+                diag.detail_fetches += 1
+                details_left -= 1
+                evaluation = evaluate_job(job)
+            except Exception as exc:
+                diag.detail_failures += 1
+                print(f"[warn] description for {job.company} '{job.title}' unavailable: {type(exc).__name__}")
+        outcome = evaluation.outcome
+        diag.add(job, outcome, evaluation.primary_code, evaluation.primary_reason, evaluation.failed_stages, evaluated=True)
+
+        if opts.diagnose:
+            continue
+        if outcome in (ACCEPTED, MANUAL):
+            state.queue(key, job.brief(), evaluation.summary(), evaluation.priority)
+        elif outcome in (REJECTED_ROLE, REJECTED_LEVEL, REJECTED_LOCATION):
+            state.cache_rejection(key, job.fingerprint(), RULES_VERSION, evaluation.summary())
+        # DEFERRED: nothing stored, so the next run tries again
+
+
+def format_message(entry):
+    job, evaluation = entry["job"], entry["evaluation"]
+    accepted = evaluation["outcome"] == ACCEPTED
+    head = "✅ ELIGIBLE" if accepted else "🔎 MANUAL REVIEW"
+    lines = [f"{head}: {job['title']} @ {job['company']}",
+             f"📍 {job['location'] or 'location not stated'}" + (f" ({job['workplace_type']})" if job.get("workplace_type") else ""),
+             f"🎯 Role: {evaluation['role'][2]}", f"🎓 Level: {evaluation['level'][2]}", f"🌍 Location: {evaluation['location'][2]}"]
+    if not accepted:
+        lines.append(f"⚠️ Check: {evaluation['primary_reason']}")
+    lines.append(job["url"])
+    return "\n".join(lines)
+
+
+def deliver(state, notifier, max_messages):
+    """Send queued jobs. A job leaves the queue only after the notifier confirmed delivery."""
+    stats = {"sent": 0, "failed": 0, "waiting": 0, "errors": []}
+    consecutive_failures = 0
+    for key, entry in state.pending_in_order():
+        if stats["sent"] >= max_messages:
+            stats["waiting"] += 1  # stays queued for the next run: never marked as seen
+            continue
+        if consecutive_failures >= 3:
+            stats["waiting"] += 1
+            continue
+        try:
+            notifier.send(format_message(entry))
+        except NotificationError as exc:
+            state.mark_failed(key, exc)
+            stats["failed"] += 1
+            stats["errors"].append(str(exc))
+            consecutive_failures += 1
+            continue
+        consecutive_failures = 0
+        state.mark_delivered(key)
+        state.save()  # persist right away: a crash now cannot cause a duplicate of this job
+        stats["sent"] += 1
+    return stats
+
+
+def run(sources, state, notifier, opts, clock=time.time):
+    diag = Diagnostics()
+    fetched = fetch_all(sources, state, diag, opts, clock)
+    process(fetched, state, opts, diag)
+    diag.check()
+    result = {"diagnostics": diag, "delivery": None}
+    if opts.diagnose:
+        return result
+    state.prune()
+    state.save()  # queue persisted BEFORE any delivery attempt
+    result["delivery"] = deliver(state, notifier, opts.max_messages)
+    state.save()
+    return result
+
+
+def build_parser():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--diagnose", action="store_true", help="dry run: no messages, no state changes, cache ignored")
+    parser.add_argument("--show", choices=[o for o in OUTCOMES], help="list the jobs that ended in this outcome (needs --diagnose)")
+    parser.add_argument("--limit", type=int, default=30, help="how many jobs --show lists")
+    parser.add_argument("--export", help="write every job with its outcome and reasons to this JSON file")
+    parser.add_argument("--no-details", action="store_true", help="never download job descriptions (fast, less accurate)")
+    parser.add_argument("--max-details", type=int, default=150, help="description downloads per run; the rest wait for the next run")
+    parser.add_argument("--max-messages", type=int, default=30, help="messages per run; the rest stay queued")
+    parser.add_argument("--print", dest="console", action="store_true", help="print instead of sending to Telegram")
+    parser.add_argument("--only", help="only sources whose name contains this text, e.g. gh:canonical")
+    return parser
+
+
+def main(argv=None):
+    args = build_parser().parse_args(argv)
+    config = json.loads(CONFIG_FILE.read_text())
+    sources = build_sources(config)
+    if args.only:
+        sources = [s for s in sources if args.only in s.name]
+    state = State(STATE_FILE)
+    notifier = ConsoleNotifier() if args.console else TelegramNotifier()
+    opts = Options(diagnose=args.diagnose, max_messages=args.max_messages, max_details=args.max_details,
+                   no_details=args.no_details, ignore_cache=args.diagnose)
+    result = run(sources, state, notifier, opts)
+    diag = result["diagnostics"]
+    print(diag.report())
+
+    if args.show:
+        rows = [r for r in diag.records if r["outcome"] == args.show][: args.limit]
+        print(f"\n--- {args.show}: first {len(rows)} jobs ---")
+        for r in rows:
+            print(f"{r['company']} | {r['title']} | {r['location']} | {r['code']}: {r['reason']}\n    {r['url']}")
+    if args.export:
+        Path(args.export).write_text(json.dumps(diag.records, indent=1, ensure_ascii=False), encoding="utf-8")
+        print(f"\nWrote {len(diag.records)} job records to {args.export}")
+
+    delivery = result["delivery"]
+    if delivery:
+        print(f"\nDelivered {delivery['sent']}, failed {delivery['failed']}, still queued {len(state.pending)}")
+        if delivery["errors"]:
+            print("Notification errors: " + "; ".join(sorted(set(delivery["errors"]))))
+        if delivery["failed"] and not delivery["sent"]:
+            return 1  # nothing could be delivered: make the run visibly fail (the queue is saved, nothing is lost)
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
