@@ -164,7 +164,7 @@ class DiagnosticsTests(BotCase):
             job(5, title="Marketing Intern", location="Skopje (Hybrid)"), # rejected: role
             job(6, title="Backend Engineer", location="Tetovo"),          # deferred (needs description)
             Job("s", "acme", "7", "", "No URL job", "Skopje (Hybrid)"),   # invalid
-        ])]
+        ], describe=lambda j: FILLER + "Recent graduates welcome. Python and Docker.")]
 
     def test_every_fetched_job_has_exactly_one_outcome(self):
         _, result = self.run_bot(self.mixed_sources(), FakeNotifier(), no_details=True)
@@ -217,6 +217,48 @@ class DiagnosticsTests(BotCase):
         _, result = self.run_bot(sources, notifier)
         self.assertEqual(result["diagnostics"].failed_sources, ["broken"])
         self.assertEqual(len(notifier.sent), 1)
+
+
+class CommandLineTests(BotCase):
+    def test_diagnose_show_and_export(self):
+        import io
+        from contextlib import redirect_stdout
+        export = Path(self.tmp.name) / "diag.json"
+        fake = [source([job(1), job(2, title="Junior Backend Engineer", location="London")])]
+        buffer = io.StringIO()
+        with mock.patch.object(job_bot, "build_sources", return_value=fake), mock.patch.object(job_bot, "STATE_FILE", self.path), \
+                redirect_stdout(buffer):
+            code = job_bot.main(["--diagnose", "--no-details", "--show", "rejected_location", "--export", str(export)])
+        output = buffer.getvalue()
+        self.assertEqual(code, 0)
+        self.assertIn("Fetched", output)
+        self.assertIn("LOC_NO_REMOTE_INDICATED", output)
+        self.assertFalse(self.path.exists())  # diagnose never touches the state
+        records = json.loads(export.read_text())
+        self.assertEqual(len(records), 2)
+        self.assertEqual({r["outcome"] for r in records}, {"accepted", "rejected_location"})
+
+    def test_normal_run_exits_nonzero_when_nothing_can_be_delivered(self):
+        import io
+        from contextlib import redirect_stdout
+        fake = [source([job(1)])]
+        with mock.patch.object(job_bot, "build_sources", return_value=fake), mock.patch.object(job_bot, "STATE_FILE", self.path), \
+                mock.patch.dict(os.environ, {}, clear=True), redirect_stdout(io.StringIO()):
+            code = job_bot.main([])
+        self.assertEqual(code, 1)                         # visible failure in CI ...
+        self.assertEqual(len(State(self.path).pending), 1)  # ... but the job is kept, not lost
+
+    def test_print_mode_delivers_to_the_console(self):
+        import io
+        from contextlib import redirect_stdout
+        fake = [source([job(1)])]
+        buffer = io.StringIO()
+        with mock.patch.object(job_bot, "build_sources", return_value=fake), mock.patch.object(job_bot, "STATE_FILE", self.path), \
+                redirect_stdout(buffer):
+            code = job_bot.main(["--print"])
+        self.assertEqual(code, 0)
+        self.assertIn("ELIGIBLE", buffer.getvalue())
+        self.assertEqual(len(State(self.path).seen), 1)
 
 
 class DescriptionHandlingTests(BotCase):
