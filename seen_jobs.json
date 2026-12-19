@@ -54530,6 +54530,37 @@
    "fp": "570902247e1a",
    "rules": 2
   },
+  "https://job-boards.greenhouse.io/gitlab/jobs/8478405002": {
+   "date": "2026-12-19",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('manager')"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'Bangalore, India' and no remote option indicated (all 5 listed locations checked)"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('supply chain')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('supply chain')"
+    ]
+   },
+   "fp": "f89429d238e4",
+   "rules": 2
+  },
   "https://job-boards.greenhouse.io/gitlab/jobs/8530337002": {
    "date": "2026-12-13",
    "evaluation": {
@@ -114820,6 +114851,37 @@
    "fp": "a47979a5bc23",
    "rules": 2
   },
+  "https://jobs.ashbyhq.com/ramp/085e48b9-793b-4d35-840f-bd3f36640648": {
+   "date": "2026-12-19",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('lead')"
+    ],
+    "location": [
+     "fail",
+     "LOC_ONSITE_OTHER",
+     "onsite role at an inaccessible location ('London, UK')"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_NO_TECH_SIGNAL",
+    "primary_reason": "description has little technical content (0 target skills)",
+    "role": [
+     "fail",
+     "ROLE_NO_TECH_SIGNAL",
+     "description has little technical content (0 target skills)"
+    ]
+   },
+   "fp": "25c41c17d595",
+   "rules": 2
+  },
   "https://jobs.ashbyhq.com/ramp/09360e92-fc95-4ba6-9611-dfefd60b13ce": {
    "date": "2026-12-13",
    "evaluation": {
@@ -115669,6 +115731,37 @@
     ]
    },
    "fp": "af095d5bc635",
+   "rules": 2
+  },
+  "https://jobs.ashbyhq.com/ramp/3ff6def4-63a5-4b36-b762-6e13c6f7f0c7": {
+   "date": "2026-12-19",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('manager')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'canada'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('events')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('events')"
+    ]
+   },
+   "fp": "468787fc7adc",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/ramp/40295bb5-3b56-4544-b7fb-5c1b20383525": {
@@ -118354,6 +118447,37 @@
    "fp": "e02f968a1f9d",
    "rules": 2
   },
+  "https://jobs.ashbyhq.com/ramp/a6f959cb-1076-40d5-bfd1-7293cc77826b": {
+   "date": "2026-12-19",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('lead')"
+    ],
+    "location": [
+     "fail",
+     "LOC_ONSITE_OTHER",
+     "onsite role at an inaccessible location ('London, UK')"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_NO_TECH_SIGNAL",
+    "primary_reason": "description has little technical content (0 target skills)",
+    "role": [
+     "fail",
+     "ROLE_NO_TECH_SIGNAL",
+     "description has little technical content (0 target skills)"
+    ]
+   },
+   "fp": "e10f14cb67f2",
+   "rules": 2
+  },
   "https://jobs.ashbyhq.com/ramp/a808d519-404a-4aee-9189-2b1ad62d0330": {
    "date": "2026-12-13",
    "evaluation": {
@@ -119895,6 +120019,37 @@
     ]
    },
    "fp": "7a22c1b23227",
+   "rules": 2
+  },
+  "https://jobs.ashbyhq.com/ramp/e963a548-bf8f-4788-8a5f-25f25926def1": {
+   "date": "2026-12-19",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('manager')"
+    ],
+    "location": [
+     "fail",
+     "LOC_ONSITE_OTHER",
+     "onsite role at an inaccessible location ('London, UK')"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('events')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('events')"
+    ]
+   },
+   "fp": "7d6b5ee49228",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/ramp/ec51d0aa-a167-4c38-b955-07c55057267d": {
@@ -176471,10 +176626,10 @@
   }
  },
  "last": {
-  "remotive:cloud": 1797637694.510902,
-  "remotive:devops": 1797637694.477078,
-  "remotive:sre": 1797637694.5467012,
-  "wwr": 1797651441.6654565
+  "remotive:cloud": 1797673791.191067,
+  "remotive:devops": 1797673791.1491306,
+  "remotive:sre": 1797673791.231331,
+  "wwr": 1797673791.0504668
  },
  "pending": {},
  "seen": {
