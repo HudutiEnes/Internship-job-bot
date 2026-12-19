@@ -163269,6 +163269,37 @@
    "fp": "c8044249b1e3",
    "rules": 2
   },
+  "https://weworkremotely.com/remote-jobs/crowdstrike-director-corporate-development-m-a-integration-operations-remote": {
+   "date": "2026-12-19",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('director')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_NO_TECH_SIGNAL",
+    "primary_reason": "description has little technical content (4 target skills)",
+    "role": [
+     "fail",
+     "ROLE_NO_TECH_SIGNAL",
+     "description has little technical content (4 target skills)"
+    ]
+   },
+   "fp": "89323e438e95",
+   "rules": 2
+  },
   "https://weworkremotely.com/remote-jobs/crowdstrike-sales-technical-intern-summer-2027-remote-gbr": {
    "date": "2026-12-18",
    "evaluation": {
@@ -163623,6 +163654,37 @@
     ]
    },
    "fp": "24b714566bff",
+   "rules": 2
+  },
+  "https://weworkremotely.com/remote-jobs/docker-director-trust-safety": {
+   "date": "2026-12-19",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('director')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'canada'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_NO_TECH_SIGNAL",
+    "primary_reason": "description has little technical content (3 target skills)",
+    "role": [
+     "fail",
+     "ROLE_NO_TECH_SIGNAL",
+     "description has little technical content (3 target skills)"
+    ]
+   },
+   "fp": "d344f5922096",
    "rules": 2
   },
   "https://weworkremotely.com/remote-jobs/docker-payroll-analyst": {
@@ -167947,6 +168009,37 @@
     ]
    },
    "fp": "92844f8629f7",
+   "rules": 2
+  },
+  "https://weworkremotely.com/remote-jobs/the-nielsen-company-it-support-specialist-ii": {
+   "date": "2026-12-19",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('ii')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('support specialist')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('support specialist')"
+    ]
+   },
+   "fp": "016f315661bf",
    "rules": 2
   },
   "https://weworkremotely.com/remote-jobs/trm-labs-enterprise-security-engineer": {
@@ -176629,7 +176722,7 @@
   "remotive:cloud": 1797673791.191067,
   "remotive:devops": 1797673791.1491306,
   "remotive:sre": 1797673791.231331,
-  "wwr": 1797673791.0504668
+  "wwr": 1797693599.7901416
  },
  "pending": {},
  "seen": {
@@ -176724,6 +176817,7 @@
   "https://weworkremotely.com/remote-jobs/databricks-associate-forward-deployed-engineer-fde": "2026-12-13",
   "https://weworkremotely.com/remote-jobs/dropbox-security-engineer-offensive-security": "2026-12-14",
   "https://weworkremotely.com/remote-jobs/dropbox-security-engineer-offensive-security-1": "2026-12-14",
+  "https://weworkremotely.com/remote-jobs/everai-llm-engineer-post-training-remote-turkey": "2026-12-19",
   "https://weworkremotely.com/remote-jobs/flexport-security-engineer-corporate-security": "2026-12-13",
   "https://weworkremotely.com/remote-jobs/flexport-security-engineer-product-security": "2026-12-13",
   "https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops": "2026-12-15",
