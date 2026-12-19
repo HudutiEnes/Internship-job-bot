@@ -53618,6 +53618,37 @@
    "fp": "670d730e2830",
    "rules": 2
   },
+  "https://job-boards.greenhouse.io/dept/jobs/8504736": {
+   "date": "2026-12-19",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('principal')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'us'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_TITLE_ONLY",
+    "primary_reason": "no technical keyword in the title and no entry-level marker (description not read)",
+    "role": [
+     "fail",
+     "ROLE_TITLE_ONLY",
+     "no technical keyword in the title and no entry-level marker (description not read)"
+    ]
+   },
+   "fp": "f6352e13bc9a",
+   "rules": 2
+  },
   "https://job-boards.greenhouse.io/discord/jobs/8649856002": {
    "date": "2026-12-13",
    "evaluation": {
@@ -176719,10 +176750,10 @@
   }
  },
  "last": {
-  "remotive:cloud": 1797673791.191067,
-  "remotive:devops": 1797673791.1491306,
-  "remotive:sre": 1797673791.231331,
-  "wwr": 1797693599.7901416
+  "remotive:cloud": 1797707601.3137338,
+  "remotive:devops": 1797707601.1571884,
+  "remotive:sre": 1797707601.4227798,
+  "wwr": 1797707600.9805834
  },
  "pending": {},
  "seen": {
