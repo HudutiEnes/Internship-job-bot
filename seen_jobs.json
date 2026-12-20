@@ -151419,6 +151419,35 @@
    "fp": "93078cab273e",
    "rules": 2
   },
+  "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138": {
+   "date": "2026-12-20",
+   "evaluation": {
+    "failed_stages": [
+     "level"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "review",
+     "LOC_EUROPE_REMOTE_UNVERIFIED",
+     "Europe/EMEA remote; no restriction found in the description, verify before applying"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_SENIOR_TITLE",
+    "primary_reason": "senior-level title ('senior')",
+    "role": [
+     "pass",
+     "ROLE_TITLE_MATCH",
+     "title names a target role ('full-stack')"
+    ]
+   },
+   "fp": "b8acb2abb3e5",
+   "rules": 2
+  },
   "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746": {
    "date": "2026-12-14",
    "evaluation": {
@@ -176750,10 +176779,10 @@
   }
  },
  "last": {
-  "remotive:cloud": 1797729434.714511,
-  "remotive:devops": 1797729434.664886,
-  "remotive:sre": 1797729434.7712674,
-  "wwr": 1797749362.2758195
+  "remotive:cloud": 1797771611.1990137,
+  "remotive:devops": 1797771611.128918,
+  "remotive:sre": 1797771611.2726047,
+  "wwr": 1797771611.0229137
  },
  "pending": {},
  "seen": {
