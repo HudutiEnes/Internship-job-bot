@@ -17882,6 +17882,66 @@
    "fp": "62b00a86a64a",
    "rules": 2
   },
+  "https://boards.greenhouse.io/cloudflare/jobs/8497397": {
+   "date": "2026-12-21",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "unknown",
+     "LEVEL_NEEDS_DESCRIPTION",
+     "no level marker in the title: description needed"
+    ],
+    "location": [
+     "fail",
+     "LOC_ONSITE_OTHER",
+     "hybrid role at an inaccessible location ('Hybrid')"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('account executive')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('account executive')"
+    ]
+   },
+   "fp": "629df7b8be6c",
+   "rules": 2
+  },
+  "https://boards.greenhouse.io/cloudflare/jobs/8497404": {
+   "date": "2026-12-21",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "unknown",
+     "LEVEL_NEEDS_DESCRIPTION",
+     "no level marker in the title: description needed"
+    ],
+    "location": [
+     "fail",
+     "LOC_ONSITE_OTHER",
+     "hybrid role at an inaccessible location ('Hybrid')"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('account executive')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('account executive')"
+    ]
+   },
+   "fp": "7a60a13f6cc8",
+   "rules": 2
+  },
   "https://boards.greenhouse.io/cloudflare/jobs/8497989": {
    "date": "2026-12-17",
    "evaluation": {
@@ -34808,6 +34868,37 @@
    "fp": "8d32adc0eb20",
    "rules": 2
   },
+  "https://careers.datadoghq.com/detail/8440177": {
+   "date": "2026-12-21",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'Tokyo, Japan' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_TITLE_ONLY",
+    "primary_reason": "no technical keyword in the title and no entry-level marker (description not read)",
+    "role": [
+     "fail",
+     "ROLE_TITLE_ONLY",
+     "no technical keyword in the title and no entry-level marker (description not read)"
+    ]
+   },
+   "fp": "b4c9fff79d74",
+   "rules": 2
+  },
   "https://careers.datadoghq.com/detail/8440361": {
    "date": "2026-12-13",
    "evaluation": {
@@ -34928,6 +35019,37 @@
     ]
    },
    "fp": "1d7d267c3ef4",
+   "rules": 2
+  },
+  "https://careers.datadoghq.com/detail/8442251": {
+   "date": "2026-12-21",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'Tokyo, Japan' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_TITLE_ONLY",
+    "primary_reason": "no technical keyword in the title and no entry-level marker (description not read)",
+    "role": [
+     "fail",
+     "ROLE_TITLE_ONLY",
+     "no technical keyword in the title and no entry-level marker (description not read)"
+    ]
+   },
+   "fp": "fe2ddbb7e711",
    "rules": 2
   },
   "https://careers.datadoghq.com/detail/8442831": {
@@ -36267,6 +36389,68 @@
     ]
    },
    "fp": "5f3295775bb4",
+   "rules": 2
+  },
+  "https://careers.datadoghq.com/detail/8505699": {
+   "date": "2026-12-21",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'Tokyo, Japan' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_TITLE_ONLY",
+    "primary_reason": "no technical keyword in the title and no entry-level marker (description not read)",
+    "role": [
+     "fail",
+     "ROLE_TITLE_ONLY",
+     "no technical keyword in the title and no entry-level marker (description not read)"
+    ]
+   },
+   "fp": "b4c9fff79d74",
+   "rules": 2
+  },
+  "https://careers.datadoghq.com/detail/8505709": {
+   "date": "2026-12-21",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'Tokyo, Japan' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_TITLE_ONLY",
+    "primary_reason": "no technical keyword in the title and no entry-level marker (description not read)",
+    "role": [
+     "fail",
+     "ROLE_TITLE_ONLY",
+     "no technical keyword in the title and no entry-level marker (description not read)"
+    ]
+   },
+   "fp": "fe2ddbb7e711",
    "rules": 2
   },
   "https://databricks.com/company/careers/open-positions/job": {
@@ -113576,6 +113760,36 @@
    "fp": "f2381c28701e",
    "rules": 2
   },
+  "https://jobs.ashbyhq.com/openai/f50a8575-731e-4ce2-94c8-e28fb82adfb0": {
+   "date": "2026-12-21",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "review",
+     "LEVEL_LOW_YEARS",
+     "asks for 2 year(s) of experience"
+    ],
+    "location": [
+     "fail",
+     "LOC_ONSITE_OTHER",
+     "hybrid role at an inaccessible location ('New York City, San Francisco')"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_NO_TECH_SIGNAL",
+    "primary_reason": "description has little technical content (2 target skills)",
+    "role": [
+     "fail",
+     "ROLE_NO_TECH_SIGNAL",
+     "description has little technical content (2 target skills)"
+    ]
+   },
+   "fp": "aba837230d5c",
+   "rules": 2
+  },
   "https://jobs.ashbyhq.com/openai/f51f750f-a737-4441-8f96-30133a2a8049": {
    "date": "2026-12-13",
    "evaluation": {
@@ -127838,6 +128052,36 @@
     ]
    },
    "fp": "e96fc4be9b76",
+   "rules": 2
+  },
+  "https://jobs.ashbyhq.com/snowflake/7297bab6-d578-437d-b8de-b3fd85a2f5a1": {
+   "date": "2026-12-21",
+   "evaluation": {
+    "failed_stages": [
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_ONSITE_OTHER",
+     "hybrid role at an inaccessible location ('IN-Bangalore-MSO')"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_SENIOR_TITLE",
+    "primary_reason": "senior-level title ('senior')",
+    "role": [
+     "pass",
+     "ROLE_DESCRIPTION_MATCH",
+     "generic engineering title ('engineer') with technical description"
+    ]
+   },
+   "fp": "b11c7def8923",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/737e26ff-7ac1-493e-8385-868093ec4b78": {
@@ -176810,10 +177054,10 @@
   }
  },
  "last": {
-  "remotive:cloud": 1797800431.9320972,
-  "remotive:devops": 1797800431.8682876,
-  "remotive:sre": 1797800431.995644,
-  "wwr": 1797813311.2453547
+  "remotive:cloud": 1797835589.0853472,
+  "remotive:devops": 1797835589.0451968,
+  "remotive:sre": 1797835589.1279178,
+  "wwr": 1797835589.0015814
  },
  "pending": {},
  "seen": {
