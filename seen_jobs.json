@@ -73784,7 +73784,7 @@
    "rules": 2
   },
   "https://job-boards.greenhouse.io/vercel/jobs/6093255004": {
-   "date": "2026-12-13",
+   "date": "2026-12-21",
    "evaluation": {
     "failed_stages": [
      "location"
@@ -73804,12 +73804,12 @@
     "primary_code": "LOC_ONSITE_OTHER",
     "primary_reason": "hybrid role at an inaccessible location ('Hybrid - San Francisco, New York City')",
     "role": [
-     "pass",
-     "ROLE_TITLE_MATCH",
-     "title names a target role ('software engineer')"
+     "unknown",
+     "ROLE_NEEDS_DESCRIPTION",
+     "generic or entry-level title: description needed"
     ]
    },
-   "fp": "6c3d4a73f675",
+   "fp": "165c638a6900",
    "rules": 2
   },
   "https://job-boards.greenhouse.io/vercel/jobs/6102335004": {
@@ -80147,7 +80147,7 @@
    "rules": 2
   },
   "https://jobs.ashbyhq.com/notion/34a5e41b-1457-46ca-8e35-5cfc4ad81b3f": {
-   "date": "2026-12-13",
+   "date": "2026-12-21",
    "evaluation": {
     "failed_stages": [
      "role",
@@ -80174,7 +80174,7 @@
      "non-technical title ('marketing')"
     ]
    },
-   "fp": "d558e89724ad",
+   "fp": "7b15eae2f33e",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/notion/369fd192-61d8-48d2-9430-49905d733349": {
@@ -129234,6 +129234,37 @@
    "fp": "ac937ffa6c19",
    "rules": 2
   },
+  "https://jobs.ashbyhq.com/snowflake/8e7a3ceb-4cdd-4d7e-b958-6d8e11bd393e": {
+   "date": "2026-12-21",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('manager')"
+    ],
+    "location": [
+     "fail",
+     "LOC_ONSITE_OTHER",
+     "onsite role at an inaccessible location ('AU-Sydney, AU-Melbourne')"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_NO_TECH_SIGNAL",
+    "primary_reason": "description has little technical content (4 target skills)",
+    "role": [
+     "fail",
+     "ROLE_NO_TECH_SIGNAL",
+     "description has little technical content (4 target skills)"
+    ]
+   },
+   "fp": "25c386ebc607",
+   "rules": 2
+  },
   "https://jobs.ashbyhq.com/snowflake/8e88251e-e77e-428e-bccf-dc1ccadc22ef": {
    "date": "2026-12-13",
    "evaluation": {
@@ -176782,7 +176813,7 @@
   "remotive:cloud": 1797800431.9320972,
   "remotive:devops": 1797800431.8682876,
   "remotive:sre": 1797800431.995644,
-  "wwr": 1797800431.7328753
+  "wwr": 1797813311.2453547
  },
  "pending": {},
  "seen": {
