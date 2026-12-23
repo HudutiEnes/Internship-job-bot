@@ -3061,7 +3061,7 @@
    "rules": 2
   },
   "https://boards.greenhouse.io/cloudflare/jobs/8097947": {
-   "date": "2026-12-13",
+   "date": "2026-12-23",
    "evaluation": {
     "failed_stages": [
      "role",
@@ -3088,7 +3088,7 @@
      "non-technical title ('pre-sales')"
     ]
    },
-   "fp": "6f042084168d",
+   "fp": "84e753a0628c",
    "rules": 2
   },
   "https://boards.greenhouse.io/cloudflare/jobs/8099002": {
@@ -17453,6 +17453,37 @@
     ]
    },
    "fp": "fd50239f511a",
+   "rules": 2
+  },
+  "https://boards.greenhouse.io/cloudflare/jobs/8484836": {
+   "date": "2026-12-23",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('manager')"
+    ],
+    "location": [
+     "fail",
+     "LOC_ONSITE_OTHER",
+     "hybrid role at an inaccessible location ('Hybrid')"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('marketing')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('marketing')"
+    ]
+   },
+   "fp": "f71ac51fa907",
    "rules": 2
   },
   "https://boards.greenhouse.io/cloudflare/jobs/8485020": {
@@ -59895,6 +59926,35 @@
     ]
    },
    "fp": "f40412917823",
+   "rules": 2
+  },
+  "https://job-boards.greenhouse.io/gitlab/jobs/8924952002": {
+   "date": "2026-12-23",
+   "evaluation": {
+    "failed_stages": [
+     "location"
+    ],
+    "level": [
+     "pass",
+     "LEVEL_ENTRY_TITLE",
+     "entry-level marker in title ('associate')"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'Bangalore, India' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_location",
+    "primary_code": "LOC_NO_REMOTE_INDICATED",
+    "primary_reason": "office location 'Bangalore, India' and no remote option indicated",
+    "role": [
+     "unknown",
+     "ROLE_NEEDS_DESCRIPTION",
+     "generic or entry-level title: description needed"
+    ]
+   },
+   "fp": "cbc48b385513",
    "rules": 2
   },
   "https://job-boards.greenhouse.io/gitlab/jobs/8926105002": {
@@ -106909,6 +106969,37 @@
    "fp": "aec5b536a867",
    "rules": 2
   },
+  "https://jobs.ashbyhq.com/openai/a419f833-613c-4530-9c34-bcd578cd27c3": {
+   "date": "2026-12-23",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('head of')"
+    ],
+    "location": [
+     "fail",
+     "LOC_ONSITE_OTHER",
+     "hybrid role at an inaccessible location ('Singapore')"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_NO_TECH_SIGNAL",
+    "primary_reason": "description has little technical content (0 target skills)",
+    "role": [
+     "fail",
+     "ROLE_NO_TECH_SIGNAL",
+     "description has little technical content (0 target skills)"
+    ]
+   },
+   "fp": "4651d2fcead5",
+   "rules": 2
+  },
   "https://jobs.ashbyhq.com/openai/a433a2d5-dda5-434f-aae2-4675a90a0d3f": {
    "date": "2026-12-18",
    "evaluation": {
@@ -133037,7 +133128,7 @@
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/97259eca-0fd4-4572-8d45-cd1683ae6beb": {
-   "date": "2026-12-13",
+   "date": "2026-12-23",
    "evaluation": {
     "failed_stages": [
      "level",
@@ -133051,7 +133142,7 @@
     "location": [
      "fail",
      "LOC_NO_REMOTE_INDICATED",
-     "office location 'AU-Melbourne, AU-Sydney' and no remote option indicated"
+     "office location 'AU-Perth-WW, AU-Sydney' and no remote option indicated"
     ],
     "needs_description": false,
     "outcome": "rejected_level",
@@ -133063,7 +133154,7 @@
      "generic engineering title ('engineer') with technical description"
     ]
    },
-   "fp": "da91908c4dd3",
+   "fp": "5aff0096a05b",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/973210a8-02cb-4a67-bfff-71805a5bb0a8": {
@@ -135675,6 +135766,37 @@
    "fp": "9e8f112af593",
    "rules": 2
   },
+  "https://jobs.ashbyhq.com/snowflake/bc8d96ce-77fe-43df-8a40-312dd9de0300": {
+   "date": "2026-12-23",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_YEARS_REQUIRED",
+     "requires 5+ years of experience ('5+ years')"
+    ],
+    "location": [
+     "fail",
+     "LOC_ONSITE_OTHER",
+     "onsite role at an inaccessible location ('FR-Paris')"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('account executive')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('account executive')"
+    ]
+   },
+   "fp": "254cc54ff92d",
+   "rules": 2
+  },
   "https://jobs.ashbyhq.com/snowflake/bd570db9-73d3-4aa9-a238-307407677cc5": {
    "date": "2026-12-13",
    "evaluation": {
@@ -137663,6 +137785,36 @@
     ]
    },
    "fp": "34eaa04319ee",
+   "rules": 2
+  },
+  "https://jobs.ashbyhq.com/snowflake/e6428257-84ad-46d8-9c20-cf9131c97c91": {
+   "date": "2026-12-23",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "review",
+     "LEVEL_UNSPECIFIED",
+     "no seniority stated in title or description: check the level yourself"
+    ],
+    "location": [
+     "fail",
+     "LOC_ONSITE_OTHER",
+     "onsite role at an inaccessible location ('AU-Sydney')"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('account executive')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('account executive')"
+    ]
+   },
+   "fp": "c3d11a39237c",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/e649bc05-6cbb-43d8-af72-443b59bcecb8": {
@@ -166392,6 +166544,37 @@
    "fp": "97ba8fc2fb1b",
    "rules": 2
   },
+  "https://sumup.com/careers/positions/8998621002": {
+   "date": "2026-12-23",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('lead')"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'Berlin, Germany' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('people operations')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('people operations')"
+    ]
+   },
+   "fp": "d38469e14193",
+   "rules": 2
+  },
   "https://weworkremotely.com/remote-jobs/6sense-staff-security-engineer-appsec": {
    "date": "2026-12-13",
    "evaluation": {
@@ -181669,10 +181852,10 @@
   }
  },
  "last": {
-  "remotive:cloud": 1798000303.508899,
-  "remotive:devops": 1798000303.4302151,
-  "remotive:sre": 1798000303.5786457,
-  "wwr": 1798000303.2927573
+  "remotive:cloud": 1798027087.453842,
+  "remotive:devops": 1798027087.414637,
+  "remotive:sre": 1798027087.500675,
+  "wwr": 1798027087.366259
  },
  "pending": {},
  "seen": {
