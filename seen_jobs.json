@@ -55257,6 +55257,35 @@
    "fp": "f3e0afae0f3a",
    "rules": 2
   },
+  "https://job-boards.greenhouse.io/discord/jobs/8856460002": {
+   "date": "2026-12-23",
+   "evaluation": {
+    "failed_stages": [
+     "location"
+    ],
+    "level": [
+     "unknown",
+     "LEVEL_NEEDS_DESCRIPTION",
+     "no level marker in the title: description needed"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'San Francisco Bay Area' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_location",
+    "primary_code": "LOC_NO_REMOTE_INDICATED",
+    "primary_reason": "office location 'San Francisco Bay Area' and no remote option indicated",
+    "role": [
+     "unknown",
+     "ROLE_NEEDS_DESCRIPTION",
+     "generic or entry-level title: description needed"
+    ]
+   },
+   "fp": "edec53e3aaa1",
+   "rules": 2
+  },
   "https://job-boards.greenhouse.io/discord/jobs/8865033002": {
    "date": "2026-12-13",
    "evaluation": {
@@ -55956,6 +55985,66 @@
     ]
    },
    "fp": "570902247e1a",
+   "rules": 2
+  },
+  "https://job-boards.greenhouse.io/discord/jobs/8989106002": {
+   "date": "2026-12-23",
+   "evaluation": {
+    "failed_stages": [
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'San Francisco Bay Area' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_SENIOR_TITLE",
+    "primary_reason": "senior-level title ('senior')",
+    "role": [
+     "unknown",
+     "ROLE_NEEDS_DESCRIPTION",
+     "generic or entry-level title: description needed"
+    ]
+   },
+   "fp": "26f0dd191ff2",
+   "rules": 2
+  },
+  "https://job-boards.greenhouse.io/discord/jobs/8992991002": {
+   "date": "2026-12-23",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "unknown",
+     "LEVEL_NEEDS_DESCRIPTION",
+     "no level marker in the title: description needed"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'Chicago, IL, Los Angeles, CA, New York, NY' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('account executive')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('account executive')"
+    ]
+   },
+   "fp": "6e81bf73093f",
    "rules": 2
   },
   "https://job-boards.greenhouse.io/gitlab/jobs/8478405002": {
@@ -70807,6 +70896,37 @@
    "fp": "53a84e288ddc",
    "rules": 2
   },
+  "https://job-boards.greenhouse.io/pagerduty/jobs/6304938004": {
+   "date": "2026-12-23",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'San Francisco' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('executive assistant')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('executive assistant')"
+    ]
+   },
+   "fp": "3dced2c22f5c",
+   "rules": 2
+  },
   "https://job-boards.greenhouse.io/protonai/jobs/5994707004": {
    "date": "2026-12-13",
    "evaluation": {
@@ -74798,6 +74918,35 @@
     ]
    },
    "fp": "78b0878a8292",
+   "rules": 2
+  },
+  "https://job-boards.greenhouse.io/twilio/jobs/8476928": {
+   "date": "2026-12-23",
+   "evaluation": {
+    "failed_stages": [
+     "location"
+    ],
+    "level": [
+     "unknown",
+     "LEVEL_NEEDS_DESCRIPTION",
+     "no level marker in the title: description needed"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'us'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_location",
+    "primary_code": "LOC_REMOTE_RESTRICTED",
+    "primary_reason": "remote but limited to 'us'",
+    "role": [
+     "pass",
+     "ROLE_TITLE_MATCH",
+     "title names a target role ('software engineer')"
+    ]
+   },
+   "fp": "180253bc9ce2",
    "rules": 2
   },
   "https://job-boards.greenhouse.io/twilio/jobs/8478015": {
@@ -122012,6 +122161,37 @@
    "fp": "0a6afe24a899",
    "rules": 2
   },
+  "https://jobs.ashbyhq.com/ramp/b4cbb19e-8249-4339-8eac-20e3806d7999": {
+   "date": "2026-12-23",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SUBSTANTIAL_EXPERIENCE",
+     "asks for 'Proven track record'"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'new york'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('account executive')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('account executive')"
+    ]
+   },
+   "fp": "e4dea996eca3",
+   "rules": 2
+  },
   "https://jobs.ashbyhq.com/ramp/b55447c0-4adc-42eb-9ca2-f88fd44e0e5b": {
    "date": "2026-12-13",
    "evaluation": {
@@ -129156,6 +129336,36 @@
     ]
    },
    "fp": "eebf003cee4e",
+   "rules": 2
+  },
+  "https://jobs.ashbyhq.com/snowflake/4ffb5b40-44ea-4a69-80c9-bf015d61c8b9": {
+   "date": "2026-12-23",
+   "evaluation": {
+    "failed_stages": [
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('principal')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'china'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_SENIOR_TITLE",
+    "primary_reason": "senior-level title ('principal')",
+    "role": [
+     "pass",
+     "ROLE_DESCRIPTION_MATCH",
+     "generic engineering title ('engineer') with technical description"
+    ]
+   },
+   "fp": "9bac49728233",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/5007110a-cc07-475f-ad81-8c1e5f4fee94": {
@@ -181459,10 +181669,10 @@
   }
  },
  "last": {
-  "remotive:cloud": 1797964871.1452446,
-  "remotive:devops": 1797964871.0479977,
-  "remotive:sre": 1797964871.199495,
-  "wwr": 1797982733.932414
+  "remotive:cloud": 1798000303.508899,
+  "remotive:devops": 1798000303.4302151,
+  "remotive:sre": 1798000303.5786457,
+  "wwr": 1798000303.2927573
  },
  "pending": {},
  "seen": {
