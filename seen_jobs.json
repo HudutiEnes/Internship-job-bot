@@ -48928,6 +48928,36 @@
    "fp": "4773baa87e05",
    "rules": 2
   },
+  "https://job-boards.greenhouse.io/dept/jobs/8252358": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "unknown",
+     "LEVEL_NEEDS_DESCRIPTION",
+     "no level marker in the title: description needed"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'Toronto' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('talent')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('talent')"
+    ]
+   },
+   "fp": "506727493654",
+   "rules": 2
+  },
   "https://job-boards.greenhouse.io/dept/jobs/8259079": {
    "date": "2026-12-13",
    "evaluation": {
@@ -65206,6 +65236,37 @@
    "fp": "15f20d5e8914",
    "rules": 2
   },
+  "https://job-boards.greenhouse.io/gitlab/jobs/8995480002": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('architect')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'united states'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('solutions architect')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('solutions architect')"
+    ]
+   },
+   "fp": "ca74a9e98f2b",
+   "rules": 2
+  },
   "https://job-boards.greenhouse.io/gitlab/jobs/8995507002": {
    "date": "2026-12-22",
    "evaluation": {
@@ -65298,6 +65359,68 @@
    "fp": "e289065981c3",
    "rules": 2
   },
+  "https://job-boards.greenhouse.io/gitlab/jobs/8997893002": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'united states'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('solutions architect')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('solutions architect')"
+    ]
+   },
+   "fp": "c6576538903f",
+   "rules": 2
+  },
+  "https://job-boards.greenhouse.io/gitlab/jobs/8997945002": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('architect')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'united states'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('solutions architect')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('solutions architect')"
+    ]
+   },
+   "fp": "2986e32bda8d",
+   "rules": 2
+  },
   "https://job-boards.greenhouse.io/gitlab/jobs/8998729002": {
    "date": "2026-12-24",
    "evaluation": {
@@ -65355,6 +65478,37 @@
     ]
    },
    "fp": "1e73a27a70c3",
+   "rules": 2
+  },
+  "https://job-boards.greenhouse.io/gitlab/jobs/8999384002": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'united states'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('analyst')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('analyst')"
+    ]
+   },
+   "fp": "4073b67f5491",
    "rules": 2
   },
   "https://job-boards.greenhouse.io/grafanalabs/jobs/5694251004": {
@@ -168804,6 +168958,66 @@
    "fp": "656a60dfc5e9",
    "rules": 2
   },
+  "https://weworkremotely.com/remote-jobs/crowdstrike-incident-response-senior-consultant": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'asia'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_NO_TECH_SIGNAL",
+    "primary_reason": "description has little technical content (3 target skills)",
+    "role": [
+     "fail",
+     "ROLE_NO_TECH_SIGNAL",
+     "description has little technical content (3 target skills)"
+    ]
+   },
+   "fp": "386fac7c328b",
+   "rules": 2
+  },
+  "https://weworkremotely.com/remote-jobs/crowdstrike-network-development-engineer-it-cloud-infrastructure-remote": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "location"
+    ],
+    "level": [
+     "review",
+     "LEVEL_LOW_YEARS",
+     "asks for 2 year(s) of experience"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_location",
+    "primary_code": "LOC_REMOTE_RESTRICTED",
+    "primary_reason": "remote but limited to 'usa'",
+    "role": [
+     "pass",
+     "ROLE_TITLE_MATCH",
+     "title names a target role ('cloud')"
+    ]
+   },
+   "fp": "09dcf7afcbd0",
+   "rules": 2
+  },
   "https://weworkremotely.com/remote-jobs/crowdstrike-principal-security-researcher-agentic-red-teaming-remote": {
    "date": "2026-12-21",
    "evaluation": {
@@ -171828,6 +172042,66 @@
    "fp": "820648867a5f",
    "rules": 2
   },
+  "https://weworkremotely.com/remote-jobs/nvidia-senior-distributed-software-engineer-golang-dgx-cloud": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_SENIOR_TITLE",
+    "primary_reason": "senior-level title ('senior')",
+    "role": [
+     "pass",
+     "ROLE_TITLE_MATCH",
+     "title names a target role ('cloud')"
+    ]
+   },
+   "fp": "4b519d3c9ae0",
+   "rules": 2
+  },
+  "https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_SENIOR_TITLE",
+    "primary_reason": "senior-level title ('senior')",
+    "role": [
+     "pass",
+     "ROLE_TITLE_MATCH",
+     "title names a target role ('cloud')"
+    ]
+   },
+   "fp": "a725aa624aad",
+   "rules": 2
+  },
   "https://weworkremotely.com/remote-jobs/nvidia-senior-security-software-engineer-vulnerability-operations": {
    "date": "2026-12-22",
    "evaluation": {
@@ -171947,6 +172221,36 @@
     ]
    },
    "fp": "f5023f932b43",
+   "rules": 2
+  },
+  "https://weworkremotely.com/remote-jobs/nvidia-senior-systems-engineer-agentic-ai": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_SENIOR_TITLE",
+    "primary_reason": "senior-level title ('senior')",
+    "role": [
+     "pass",
+     "ROLE_TITLE_MATCH",
+     "title names a target role ('systems engineer')"
+    ]
+   },
+   "fp": "867d64f19fa2",
    "rules": 2
   },
   "https://weworkremotely.com/remote-jobs/okta-staff-site-reliability-engineer": {
@@ -174152,6 +174456,35 @@
    "fp": "f8776d9cb1bd",
    "rules": 2
   },
+  "https://weworkremotely.com/remote-jobs/trm-labs-software-engineer-marketing-ai-automation": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "location"
+    ],
+    "level": [
+     "review",
+     "LEVEL_UNSPECIFIED",
+     "no seniority stated in title or description: check the level yourself"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_location",
+    "primary_code": "LOC_REMOTE_RESTRICTED",
+    "primary_reason": "remote but limited to 'usa'",
+    "role": [
+     "pass",
+     "ROLE_TITLE_MATCH",
+     "title names a target role ('software engineer')"
+    ]
+   },
+   "fp": "2a49a10ae17e",
+   "rules": 2
+  },
   "https://weworkremotely.com/remote-jobs/ttec-digital-senior-manager-data-engineering": {
    "date": "2026-12-22",
    "evaluation": {
@@ -175005,6 +175338,36 @@
     ]
    },
    "fp": "ecfbe0f81b74",
+   "rules": 2
+  },
+  "https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-3rd-shift": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_SENIOR_TITLE",
+    "primary_reason": "senior-level title ('senior')",
+    "role": [
+     "pass",
+     "ROLE_DESCRIPTION_MATCH",
+     "generic engineering title ('network engineer') with technical description"
+    ]
+   },
+   "fp": "f5ebe7250dee",
    "rules": 2
   },
   "https://weworkremotely.com/remote-jobs/wrike-senior-cloudops-engineer-network-engineer": {
@@ -183191,10 +183554,10 @@
   }
  },
  "last": {
-  "remotive:cloud": 1798113903.4552379,
-  "remotive:devops": 1798113903.4108272,
-  "remotive:sre": 1798113903.5267766,
-  "wwr": 1798113903.293724
+  "remotive:cloud": 1798139039.7427263,
+  "remotive:devops": 1798139039.6572194,
+  "remotive:sre": 1798139039.8071792,
+  "wwr": 1798139039.5258222
  },
  "pending": {},
  "seen": {
