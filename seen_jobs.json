@@ -47379,6 +47379,36 @@
    "fp": "53789a0f49f3",
    "rules": 2
   },
+  "https://job-boards.greenhouse.io/dept/jobs/7981957": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "unknown",
+     "LEVEL_NEEDS_DESCRIPTION",
+     "no level marker in the title: description needed"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'London, Manchester' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_TITLE_ONLY",
+    "primary_reason": "no technical keyword in the title and no entry-level marker (description not read)",
+    "role": [
+     "fail",
+     "ROLE_TITLE_ONLY",
+     "no technical keyword in the title and no entry-level marker (description not read)"
+    ]
+   },
+   "fp": "e13d04d9dd6c",
+   "rules": 2
+  },
   "https://job-boards.greenhouse.io/dept/jobs/7983372": {
    "date": "2026-12-13",
    "evaluation": {
@@ -64994,6 +65024,36 @@
    "fp": "93999bad94d9",
    "rules": 2
   },
+  "https://job-boards.greenhouse.io/gitlab/jobs/8993714002": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "unknown",
+     "LEVEL_NEEDS_DESCRIPTION",
+     "no level marker in the title: description needed"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'germany'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('account executive')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('account executive')"
+    ]
+   },
+   "fp": "eb8dee17dc55",
+   "rules": 2
+  },
   "https://job-boards.greenhouse.io/gitlab/jobs/8994161002": {
    "date": "2026-12-22",
    "evaluation": {
@@ -65236,6 +65296,36 @@
     ]
    },
    "fp": "e289065981c3",
+   "rules": 2
+  },
+  "https://job-boards.greenhouse.io/gitlab/jobs/8998729002": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "unknown",
+     "LEVEL_NEEDS_DESCRIPTION",
+     "no level marker in the title: description needed"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'germany'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('account executive')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('account executive')"
+    ]
+   },
+   "fp": "2601f8afbe65",
    "rules": 2
   },
   "https://job-boards.greenhouse.io/gitlab/jobs/8998998002": {
@@ -76188,6 +76278,36 @@
     ]
    },
    "fp": "85b1049ec2b2",
+   "rules": 2
+  },
+  "https://job-boards.greenhouse.io/twilio/jobs/8511690": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "unknown",
+     "LEVEL_NEEDS_DESCRIPTION",
+     "no level marker in the title: description needed"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'united kingdom'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('account executive')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('account executive')"
+    ]
+   },
+   "fp": "495dc0c27f42",
    "rules": 2
   },
   "https://job-boards.greenhouse.io/vercel/jobs/5039945004": {
@@ -133461,6 +133581,35 @@
    "fp": "3f6d6c17d4d8",
    "rules": 2
   },
+  "https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "location"
+    ],
+    "level": [
+     "pass",
+     "LEVEL_INTERN",
+     "internship / student position"
+    ],
+    "location": [
+     "fail",
+     "LOC_ONSITE_OTHER",
+     "onsite role at an inaccessible location ('PL-Warsaw-Lixa C')"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_location",
+    "primary_code": "LOC_ONSITE_OTHER",
+    "primary_reason": "onsite role at an inaccessible location ('PL-Warsaw-Lixa C')",
+    "role": [
+     "pass",
+     "ROLE_TITLE_MATCH",
+     "title names a target role ('software engineer')"
+    ]
+   },
+   "fp": "f71fa87fab56",
+   "rules": 2
+  },
   "https://jobs.ashbyhq.com/snowflake/896da8fd-2829-44d4-a91c-0ce10daa4989": {
    "date": "2026-12-13",
    "evaluation": {
@@ -168024,6 +168173,36 @@
    "fp": "9e95b279a19d",
    "rules": 2
   },
+  "https://weworkremotely.com/remote-jobs/beyondtrust-cyber-defense-engineer-1": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_YEARS_REQUIRED",
+     "requires 4+ years of experience ('4+ years')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'north america'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_YEARS_REQUIRED",
+    "primary_reason": "requires 4+ years of experience ('4+ years')",
+    "role": [
+     "pass",
+     "ROLE_DESCRIPTION_MATCH",
+     "generic engineering title ('engineer') with technical description"
+    ]
+   },
+   "fp": "cff9fa3e5dba",
+   "rules": 2
+  },
   "https://weworkremotely.com/remote-jobs/beyondtrust-lead-to-cash-business-partner": {
    "date": "2026-12-13",
    "evaluation": {
@@ -169041,6 +169220,37 @@
     ]
    },
    "fp": "7e903305e718",
+   "rules": 2
+  },
+  "https://weworkremotely.com/remote-jobs/docker-contract-finance-systems-specialist-lead-pigment": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('lead')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('finance')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('finance')"
+    ]
+   },
+   "fp": "2bc060813f1f",
    "rules": 2
   },
   "https://weworkremotely.com/remote-jobs/docker-contract-part-time-finance-data-analyst": {
@@ -182981,10 +183191,10 @@
   }
  },
  "last": {
-  "remotive:cloud": 1798087130.2124264,
-  "remotive:devops": 1798087130.1670783,
-  "remotive:sre": 1798087130.2574563,
-  "wwr": 1798087130.0724123
+  "remotive:cloud": 1798113903.4552379,
+  "remotive:devops": 1798113903.4108272,
+  "remotive:sre": 1798113903.5267766,
+  "wwr": 1798113903.293724
  },
  "pending": {},
  "seen": {
