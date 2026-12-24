@@ -95704,6 +95704,37 @@
    "fp": "4c662035d2a0",
    "rules": 2
   },
+  "https://jobs.ashbyhq.com/openai/3b20d48a-a3a9-47cd-8f59-7a87d00e7e23": {
+   "date": "2026-12-24",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('head of')"
+    ],
+    "location": [
+     "fail",
+     "LOC_ONSITE_OTHER",
+     "hybrid role at an inaccessible location ('San Francisco')"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_NO_TECH_SIGNAL",
+    "primary_reason": "description has little technical content (1 target skills)",
+    "role": [
+     "fail",
+     "ROLE_NO_TECH_SIGNAL",
+     "description has little technical content (1 target skills)"
+    ]
+   },
+   "fp": "f00f39e7415e",
+   "rules": 2
+  },
   "https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981": {
    "date": "2026-12-13",
    "evaluation": {
@@ -183557,7 +183588,7 @@
   "remotive:cloud": 1798139039.7427263,
   "remotive:devops": 1798139039.6572194,
   "remotive:sre": 1798139039.8071792,
-  "wwr": 1798139039.5258222
+  "wwr": 1798155602.450247
  },
  "pending": {},
  "seen": {
