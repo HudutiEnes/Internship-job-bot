@@ -51219,6 +51219,37 @@
    "fp": "ed6fd3eac01d",
    "rules": 2
   },
+  "https://job-boards.greenhouse.io/dept/jobs/8401520": {
+   "date": "2026-12-25",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'Budapest' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('ppc')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('ppc')"
+    ]
+   },
+   "fp": "fc38795ff993",
+   "rules": 2
+  },
   "https://job-boards.greenhouse.io/dept/jobs/8401553": {
    "date": "2026-12-13",
    "evaluation": {
@@ -168448,6 +168479,36 @@
    "fp": "14c720df9b0b",
    "rules": 2
   },
+  "https://weworkremotely.com/remote-jobs/beyondtrust-security-researcher": {
+   "date": "2026-12-25",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "review",
+     "LEVEL_UNSPECIFIED",
+     "no seniority stated in title or description: check the level yourself"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'north america'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('researcher')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('researcher')"
+    ]
+   },
+   "fp": "e9e4cde67252",
+   "rules": 2
+  },
   "https://weworkremotely.com/remote-jobs/beyondtrust-sr-director-l2c-process-owner": {
    "date": "2026-12-13",
    "evaluation": {
@@ -168958,6 +169019,35 @@
    "fp": "14c582e04cb4",
    "rules": 2
   },
+  "https://weworkremotely.com/remote-jobs/crowdstrike-crowdstrike-next-gen-siem-associate-consultant-remote": {
+   "date": "2026-12-25",
+   "evaluation": {
+    "failed_stages": [
+     "location"
+    ],
+    "level": [
+     "pass",
+     "LEVEL_ENTRY_TITLE",
+     "entry-level marker in title ('associate') (description asks for 2 years, borderline)"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_location",
+    "primary_code": "LOC_REMOTE_RESTRICTED",
+    "primary_reason": "remote but limited to 'usa'",
+    "role": [
+     "pass",
+     "ROLE_DESCRIPTION_ONLY",
+     "title has no keyword but the description is strongly technical (8 skills)"
+    ]
+   },
+   "fp": "dcf7c2fe7b3f",
+   "rules": 2
+  },
   "https://weworkremotely.com/remote-jobs/crowdstrike-director-corporate-development-m-a-integration-operations-remote": {
    "date": "2026-12-19",
    "evaluation": {
@@ -169077,6 +169167,36 @@
     ]
    },
    "fp": "09dcf7afcbd0",
+   "rules": 2
+  },
+  "https://weworkremotely.com/remote-jobs/crowdstrike-platform-professional-services-senior-consultant-remote": {
+   "date": "2026-12-25",
+   "evaluation": {
+    "failed_stages": [
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_SENIOR_TITLE",
+    "primary_reason": "senior-level title ('senior')",
+    "role": [
+     "pass",
+     "ROLE_DESCRIPTION_MATCH",
+     "technical description (6 target skills)"
+    ]
+   },
+   "fp": "8c268383e0ea",
    "rules": 2
   },
   "https://weworkremotely.com/remote-jobs/crowdstrike-principal-security-researcher-agentic-red-teaming-remote": {
@@ -170202,6 +170322,36 @@
     ]
    },
    "fp": "65c1f08a556f",
+   "rules": 2
+  },
+  "https://weworkremotely.com/remote-jobs/gitlab-senior-automation-engineer-it": {
+   "date": "2026-12-25",
+   "evaluation": {
+    "failed_stages": [
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_SENIOR_TITLE",
+    "primary_reason": "senior-level title ('senior')",
+    "role": [
+     "pass",
+     "ROLE_TITLE_MATCH",
+     "title names a target role ('automation engineer')"
+    ]
+   },
+   "fp": "0e71af426867",
    "rules": 2
   },
   "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-germany-remote": {
@@ -173328,6 +173478,35 @@
    "fp": "b459e7aa3167",
    "rules": 2
   },
+  "https://weworkremotely.com/remote-jobs/ping-identity-technical-trainer": {
+   "date": "2026-12-25",
+   "evaluation": {
+    "failed_stages": [
+     "location"
+    ],
+    "level": [
+     "review",
+     "LEVEL_UNSPECIFIED",
+     "no seniority stated in title or description: check the level yourself"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_location",
+    "primary_code": "LOC_REMOTE_RESTRICTED",
+    "primary_reason": "remote but limited to 'usa'",
+    "role": [
+     "pass",
+     "ROLE_DESCRIPTION_MATCH",
+     "technical description (3 target skills)"
+    ]
+   },
+   "fp": "04ea40a33eb2",
+   "rules": 2
+  },
   "https://weworkremotely.com/remote-jobs/ping-identity-vp-global-support": {
    "date": "2026-12-13",
    "evaluation": {
@@ -173596,6 +173775,36 @@
    "fp": "35b3a26d4d31",
    "rules": 2
   },
+  "https://weworkremotely.com/remote-jobs/reddit-machine-learning-platform-engineer": {
+   "date": "2026-12-25",
+   "evaluation": {
+    "failed_stages": [
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_YEARS_REQUIRED",
+     "requires 3+ years of experience ('3-4 years')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_YEARS_REQUIRED",
+    "primary_reason": "requires 3+ years of experience ('3-4 years')",
+    "role": [
+     "pass",
+     "ROLE_TITLE_MATCH",
+     "title names a target role ('platform engineer')"
+    ]
+   },
+   "fp": "cca40edede0e",
+   "rules": 2
+  },
   "https://weworkremotely.com/remote-jobs/reddit-principal-engineer-security": {
    "date": "2026-12-13",
    "evaluation": {
@@ -173684,6 +173893,36 @@
     ]
    },
    "fp": "8d54707f66e2",
+   "rules": 2
+  },
+  "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer": {
+   "date": "2026-12-25",
+   "evaluation": {
+    "failed_stages": [
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_SENIOR_TITLE",
+    "primary_reason": "senior-level title ('senior')",
+    "role": [
+     "pass",
+     "ROLE_TITLE_MATCH",
+     "title names a target role ('platform engineer')"
+    ]
+   },
+   "fp": "c544683ebf7b",
    "rules": 2
   },
   "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-systems-engineer": {
@@ -183615,10 +183854,10 @@
   }
  },
  "last": {
-  "remotive:cloud": 1798172343.1595452,
-  "remotive:devops": 1798172343.1051168,
-  "remotive:sre": 1798172343.2106469,
-  "wwr": 1798172343.0272791
+  "remotive:cloud": 1798198956.2228553,
+  "remotive:devops": 1798198955.6833441,
+  "remotive:sre": 1798198957.469779,
+  "wwr": 1798198955.6057975
  },
  "pending": {},
  "seen": {
