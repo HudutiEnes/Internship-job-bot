@@ -133039,6 +133039,36 @@
    "fp": "fdc1c7f14fb2",
    "rules": 2
   },
+  "https://jobs.ashbyhq.com/snowflake/7c2df064-0f9b-4ff8-b170-90ca2a0fd9db": {
+   "date": "2026-12-25",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "review",
+     "LEVEL_UNSPECIFIED",
+     "no seniority stated in title or description: check the level yourself"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'JP-Tokyo' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('account executive')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('account executive')"
+    ]
+   },
+   "fp": "f4f4d7951bc2",
+   "rules": 2
+  },
   "https://jobs.ashbyhq.com/snowflake/7cfc07dd-927e-4bb5-8a31-a4028cc00a17": {
    "date": "2026-12-15",
    "evaluation": {
@@ -183585,10 +183615,10 @@
   }
  },
  "last": {
-  "remotive:cloud": 1798139039.7427263,
-  "remotive:devops": 1798139039.6572194,
-  "remotive:sre": 1798139039.8071792,
-  "wwr": 1798155602.450247
+  "remotive:cloud": 1798172343.1595452,
+  "remotive:devops": 1798172343.1051168,
+  "remotive:sre": 1798172343.2106469,
+  "wwr": 1798172343.0272791
  },
  "pending": {},
  "seen": {
