@@ -173656,6 +173656,37 @@
    "fp": "3b28fa3fad4e",
    "rules": 2
   },
+  "https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager-2": {
+   "date": "2026-12-26",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('manager')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('sales')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('sales')"
+    ]
+   },
+   "fp": "a6dae120dc91",
+   "rules": 2
+  },
   "https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer": {
    "date": "2026-12-21",
    "evaluation": {
@@ -183854,10 +183885,10 @@
   }
  },
  "last": {
-  "remotive:cloud": 1798280875.0817714,
-  "remotive:devops": 1798280875.044906,
-  "remotive:sre": 1798280875.1118896,
-  "wwr": 1798280874.944214
+  "remotive:cloud": 1798302989.9795628,
+  "remotive:devops": 1798302989.9184895,
+  "remotive:sre": 1798302990.016109,
+  "wwr": 1798302989.8686829
  },
  "pending": {},
  "seen": {
