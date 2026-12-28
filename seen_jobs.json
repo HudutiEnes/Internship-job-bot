@@ -18665,6 +18665,37 @@
    "fp": "19bb7befc0d4",
    "rules": 2
   },
+  "https://boards.greenhouse.io/cloudflare/jobs/8511152": {
+   "date": "2026-12-28",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_ONSITE_OTHER",
+     "hybrid role at an inaccessible location ('Hybrid')"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_TITLE_ONLY",
+    "primary_reason": "no technical keyword in the title and no entry-level marker (description not read)",
+    "role": [
+     "fail",
+     "ROLE_TITLE_ONLY",
+     "no technical keyword in the title and no entry-level marker (description not read)"
+    ]
+   },
+   "fp": "88e983a2f525",
+   "rules": 2
+  },
   "https://boards.greenhouse.io/figma/jobs/5364702004": {
    "date": "2026-12-13",
    "evaluation": {
@@ -183888,7 +183919,7 @@
   "remotive:cloud": 1798411512.9992144,
   "remotive:devops": 1798411512.958089,
   "remotive:sre": 1798411513.0457315,
-  "wwr": 1798411512.863664
+  "wwr": 1798425461.343109
  },
  "pending": {},
  "seen": {
