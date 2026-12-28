@@ -37363,6 +37363,68 @@
    "fp": "fe2ddbb7e711",
    "rules": 2
   },
+  "https://careers.datadoghq.com/detail/8507283": {
+   "date": "2026-12-28",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'New York, New York, USA' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('marketing')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('marketing')"
+    ]
+   },
+   "fp": "019ee0ddc036",
+   "rules": 2
+  },
+  "https://careers.datadoghq.com/detail/8508391": {
+   "date": "2026-12-28",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('manager')"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'New York, New York, USA' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_TITLE_ONLY",
+    "primary_reason": "no technical keyword in the title and no entry-level marker (description not read)",
+    "role": [
+     "fail",
+     "ROLE_TITLE_ONLY",
+     "no technical keyword in the title and no entry-level marker (description not read)"
+    ]
+   },
+   "fp": "a29ba65533dd",
+   "rules": 2
+  },
   "https://careers.datadoghq.com/detail/8508709": {
    "date": "2026-12-22",
    "evaluation": {
@@ -54553,7 +54615,7 @@
    "rules": 2
   },
   "https://job-boards.greenhouse.io/dept/jobs/8500635": {
-   "date": "2026-12-18",
+   "date": "2026-12-28",
    "evaluation": {
     "failed_stages": [
      "role",
@@ -54580,7 +54642,7 @@
      "no technical keyword in the title and no entry-level marker (description not read)"
     ]
    },
-   "fp": "1ccd5473fb4e",
+   "fp": "3cca1243c2c0",
    "rules": 2
   },
   "https://job-boards.greenhouse.io/dept/jobs/8500658": {
@@ -80340,6 +80402,37 @@
     ]
    },
    "fp": "1b780c95fd5d",
+   "rules": 2
+  },
+  "https://jobs.ashbyhq.com/linear/ea0f12b2-5f8c-475f-9e26-c66014d5a714": {
+   "date": "2026-12-28",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('manager')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'north america'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('marketing')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('marketing')"
+    ]
+   },
+   "fp": "a842fe1c0e37",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/linear/eac7f181-d658-4943-9430-51bae2bcd110": {
@@ -126957,6 +127050,36 @@
    "fp": "4238b9f4f4eb",
    "rules": 2
   },
+  "https://jobs.ashbyhq.com/snowflake/0daa902f-64ce-4aba-a015-abcca5f867e8": {
+   "date": "2026-12-28",
+   "evaluation": {
+    "failed_stages": [
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_ONSITE_OTHER",
+     "hybrid role at an inaccessible location ('US-CA-Menlo Park')"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_SENIOR_TITLE",
+    "primary_reason": "senior-level title ('senior')",
+    "role": [
+     "pass",
+     "ROLE_DESCRIPTION_ONLY",
+     "title has no keyword but the description is strongly technical (8 skills)"
+    ]
+   },
+   "fp": "f965aae36edf",
+   "rules": 2
+  },
   "https://jobs.ashbyhq.com/snowflake/0ddafec6-21fb-4b2a-b7ba-7d137695340c": {
    "date": "2026-12-13",
    "evaluation": {
@@ -129651,7 +129774,7 @@
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/3aa4159f-3132-416d-b46c-9e8a198c3810": {
-   "date": "2026-12-23",
+   "date": "2026-12-28",
    "evaluation": {
     "failed_stages": [
      "role",
@@ -129678,7 +129801,7 @@
      "description has little technical content (1 target skills)"
     ]
    },
-   "fp": "cb55b7abe401",
+   "fp": "24f7c7dbdcb8",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/3b88b373-39b0-472c-99ec-410efdf37a15": {
@@ -145367,7 +145490,7 @@
    "rules": 2
   },
   "https://jobs.dropbox.com/listing/8433783": {
-   "date": "2026-12-13",
+   "date": "2026-12-28",
    "evaluation": {
     "failed_stages": [
      "role",
@@ -145393,7 +145516,7 @@
      "non-technical title ('account executive')"
     ]
    },
-   "fp": "70580bffcd2e",
+   "fp": "63d60f5ec955",
    "rules": 2
   },
   "https://jobs.dropbox.com/listing/8443107": {
@@ -145820,6 +145943,36 @@
     ]
    },
    "fp": "0eb12edb5cfd",
+   "rules": 2
+  },
+  "https://jobs.dropbox.com/listing/8509807": {
+   "date": "2026-12-28",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "pass",
+     "LEVEL_INTERN",
+     "internship / student position"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'us'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('marketing')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('marketing')"
+    ]
+   },
+   "fp": "c1720ce495fb",
    "rules": 2
   },
   "https://jobs.elastic.co/jobs": {
@@ -158002,6 +158155,36 @@
    "fp": "28056cb05368",
    "rules": 2
   },
+  "https://sumup.com/careers/positions/8097283002": {
+   "date": "2026-12-28",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "unknown",
+     "LEVEL_NEEDS_DESCRIPTION",
+     "no level marker in the title: description needed"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'Barcelona, Barcelona, Spain' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('sales')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('sales')"
+    ]
+   },
+   "fp": "c363bc2ba38f",
+   "rules": 2
+  },
   "https://sumup.com/careers/positions/8097315002": {
    "date": "2026-12-13",
    "evaluation": {
@@ -162638,10 +162821,9 @@
    "rules": 2
   },
   "https://sumup.com/careers/positions/8842345002": {
-   "date": "2026-12-13",
+   "date": "2026-12-28",
    "evaluation": {
     "failed_stages": [
-     "role",
      "location"
     ],
     "level": [
@@ -162655,16 +162837,16 @@
      "office location 'S\u00e3o Paulo, S\u00e3o Paulo, Brazil' and no remote option indicated"
     ],
     "needs_description": false,
-    "outcome": "rejected_role",
-    "primary_code": "ROLE_TITLE_ONLY",
-    "primary_reason": "no technical keyword in the title and no entry-level marker (description not read)",
+    "outcome": "rejected_location",
+    "primary_code": "LOC_NO_REMOTE_INDICATED",
+    "primary_reason": "office location 'S\u00e3o Paulo, S\u00e3o Paulo, Brazil' and no remote option indicated",
     "role": [
-     "fail",
-     "ROLE_TITLE_ONLY",
-     "no technical keyword in the title and no entry-level marker (description not read)"
+     "unknown",
+     "ROLE_NEEDS_DESCRIPTION",
+     "generic or entry-level title: description needed"
     ]
    },
-   "fp": "453465d263ed",
+   "fp": "00d13541a749",
    "rules": 2
   },
   "https://sumup.com/careers/positions/8842348002": {
@@ -166620,6 +166802,36 @@
    "fp": "16b11c52388c",
    "rules": 2
   },
+  "https://sumup.com/careers/positions/8963723002": {
+   "date": "2026-12-28",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "unknown",
+     "LEVEL_NEEDS_DESCRIPTION",
+     "no level marker in the title: description needed"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'Americana, S\u00e3o Paulo, Brazil' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_TITLE_ONLY",
+    "primary_reason": "no technical keyword in the title and no entry-level marker (description not read)",
+    "role": [
+     "fail",
+     "ROLE_TITLE_ONLY",
+     "no technical keyword in the title and no entry-level marker (description not read)"
+    ]
+   },
+   "fp": "7cf638c1555b",
+   "rules": 2
+  },
   "https://sumup.com/careers/positions/8963724002": {
    "date": "2026-12-18",
    "evaluation": {
@@ -168067,6 +168279,36 @@
     ]
    },
    "fp": "d38469e14193",
+   "rules": 2
+  },
+  "https://sumup.com/careers/positions/8998813002": {
+   "date": "2026-12-28",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "unknown",
+     "LEVEL_NEEDS_DESCRIPTION",
+     "no level marker in the title: description needed"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'S\u00e3o Paulo, Brazil' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_TITLE_ONLY",
+    "primary_reason": "no technical keyword in the title and no entry-level marker (description not read)",
+    "role": [
+     "fail",
+     "ROLE_TITLE_ONLY",
+     "no technical keyword in the title and no entry-level marker (description not read)"
+    ]
+   },
+   "fp": "e55de3af08b6",
    "rules": 2
   },
   "https://weworkremotely.com/remote-jobs/6sense-staff-security-engineer-appsec": {
@@ -172284,6 +172526,36 @@
    "fp": "820648867a5f",
    "rules": 2
   },
+  "https://weworkremotely.com/remote-jobs/nvidia-engineering-manager-eda-infrastructure": {
+   "date": "2026-12-28",
+   "evaluation": {
+    "failed_stages": [
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('manager')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_SENIOR_TITLE",
+    "primary_reason": "senior-level title ('manager')",
+    "role": [
+     "pass",
+     "ROLE_TITLE_MATCH",
+     "title names a target role ('infrastructure')"
+    ]
+   },
+   "fp": "d0acc29bcd2e",
+   "rules": 2
+  },
   "https://weworkremotely.com/remote-jobs/nvidia-senior-distributed-software-engineer-golang-dgx-cloud": {
    "date": "2026-12-24",
    "evaluation": {
@@ -173685,6 +173957,37 @@
     ]
    },
    "fp": "3b28fa3fad4e",
+   "rules": 2
+  },
+  "https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager": {
+   "date": "2026-12-28",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('manager')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('sales')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('sales')"
+    ]
+   },
+   "fp": "3884ecee539b",
    "rules": 2
   },
   "https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager-2": {
@@ -183856,9 +184159,10 @@
    "rules": 2
   },
   "https://www.mongodb.com/careers/job": {
-   "date": "2026-12-13",
+   "date": "2026-12-28",
    "evaluation": {
     "failed_stages": [
+     "role",
      "location"
     ],
     "level": [
@@ -183869,19 +184173,19 @@
     "location": [
      "fail",
      "LOC_NO_REMOTE_INDICATED",
-     "office location 'New York City' and no remote option indicated"
+     "office location 'San Francisco' and no remote option indicated"
     ],
     "needs_description": false,
-    "outcome": "rejected_location",
-    "primary_code": "LOC_NO_REMOTE_INDICATED",
-    "primary_reason": "office location 'New York City' and no remote option indicated",
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('finance')",
     "role": [
-     "unknown",
-     "ROLE_NEEDS_DESCRIPTION",
-     "generic or entry-level title: description needed"
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('finance')"
     ]
    },
-   "fp": "5c7cbbf8ddaa",
+   "fp": "6a1336e8fb49",
    "rules": 2
   },
   "https://www.okta.com/company/careers/job-listing": {
@@ -183916,10 +184220,10 @@
   }
  },
  "last": {
-  "remotive:cloud": 1798454737.235618,
-  "remotive:devops": 1798454737.1808412,
-  "remotive:sre": 1798454737.2792008,
-  "wwr": 1798454737.0775495
+  "remotive:cloud": 1798492774.3273273,
+  "remotive:devops": 1798492774.2841425,
+  "remotive:sre": 1798492774.374514,
+  "wwr": 1798492774.1807232
  },
  "pending": {},
  "seen": {
