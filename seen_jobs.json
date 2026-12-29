@@ -18696,6 +18696,36 @@
    "fp": "88e983a2f525",
    "rules": 2
   },
+  "https://boards.greenhouse.io/cloudflare/jobs/8518255": {
+   "date": "2026-12-29",
+   "evaluation": {
+    "failed_stages": [
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('principal')"
+    ],
+    "location": [
+     "fail",
+     "LOC_ONSITE_OTHER",
+     "hybrid role at an inaccessible location ('Hybrid')"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_SENIOR_TITLE",
+    "primary_reason": "senior-level title ('principal')",
+    "role": [
+     "unknown",
+     "ROLE_NEEDS_DESCRIPTION",
+     "generic or entry-level title: description needed"
+    ]
+   },
+   "fp": "a1731a5e8fd9",
+   "rules": 2
+  },
   "https://boards.greenhouse.io/figma/jobs/5364702004": {
    "date": "2026-12-13",
    "evaluation": {
@@ -134712,6 +134742,37 @@
    "fp": "25894a23b05a",
    "rules": 2
   },
+  "https://jobs.ashbyhq.com/snowflake/974ceb10-89da-480e-89f2-5d6a2e76ee00": {
+   "date": "2026-12-29",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('manager')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'chile'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_NO_TECH_SIGNAL",
+    "primary_reason": "description has little technical content (3 target skills)",
+    "role": [
+     "fail",
+     "ROLE_NO_TECH_SIGNAL",
+     "description has little technical content (3 target skills)"
+    ]
+   },
+   "fp": "8f6edb8dca4d",
+   "rules": 2
+  },
   "https://jobs.ashbyhq.com/snowflake/9792736b-382f-4c2d-90eb-f53134ea5d37": {
    "date": "2026-12-18",
    "evaluation": {
@@ -136384,7 +136445,7 @@
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/adcd1339-0d66-4d54-8af5-1e0ca6389835": {
-   "date": "2026-12-13",
+   "date": "2026-12-29",
    "evaluation": {
     "failed_stages": [
      "level",
@@ -136397,8 +136458,8 @@
     ],
     "location": [
      "fail",
-     "LOC_NO_REMOTE_INDICATED",
-     "office location 'US-WA-Bellevue, US-CA-Menlo Park' and no remote option indicated"
+     "LOC_ONSITE_OTHER",
+     "hybrid role at an inaccessible location ('US-WA-Bellevue, US-CA-Menlo Park')"
     ],
     "needs_description": false,
     "outcome": "rejected_level",
@@ -136410,7 +136471,7 @@
      "generic engineering title ('engineering') with technical description"
     ]
    },
-   "fp": "87f124b79162",
+   "fp": "1083f551ad84",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/adcfbd9c-cd74-42a8-93ba-f0109d8b08f9": {
@@ -184220,10 +184281,10 @@
   }
  },
  "last": {
-  "remotive:cloud": 1798492774.3273273,
-  "remotive:devops": 1798492774.2841425,
-  "remotive:sre": 1798492774.374514,
-  "wwr": 1798492774.1807232
+  "remotive:cloud": 1798516393.7554326,
+  "remotive:devops": 1798516393.7013268,
+  "remotive:sre": 1798516393.7999275,
+  "wwr": 1798516393.6036227
  },
  "pending": {},
  "seen": {
