@@ -7425,7 +7425,7 @@
    "rules": 2
   },
   "https://boards.greenhouse.io/cloudflare/jobs/8248873": {
-   "date": "2026-12-13",
+   "date": "2026-12-29",
    "evaluation": {
     "failed_stages": [
      "role",
@@ -7435,7 +7435,7 @@
     "level": [
      "fail",
      "LEVEL_SENIOR_TITLE",
-     "senior-level title ('sr')"
+     "senior-level title ('senior')"
     ],
     "location": [
      "fail",
@@ -7452,7 +7452,7 @@
      "non-technical title ('program manager')"
     ]
    },
-   "fp": "8fc14752ea40",
+   "fp": "0c46fe11f5d7",
    "rules": 2
   },
   "https://boards.greenhouse.io/cloudflare/jobs/8248907": {
@@ -37329,6 +37329,36 @@
     ]
    },
    "fp": "5f3295775bb4",
+   "rules": 2
+  },
+  "https://careers.datadoghq.com/detail/8501893": {
+   "date": "2026-12-29",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "unknown",
+     "LEVEL_NEEDS_DESCRIPTION",
+     "no level marker in the title: description needed"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'New York, New York, USA' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('analyst')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('analyst')"
+    ]
+   },
+   "fp": "524e0b5a4b39",
    "rules": 2
   },
   "https://careers.datadoghq.com/detail/8505699": {
@@ -146005,6 +146035,68 @@
    "fp": "80ee7989b992",
    "rules": 2
   },
+  "https://jobs.dropbox.com/listing/8494956": {
+   "date": "2026-12-29",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('manager')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'us'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('program manager')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('program manager')"
+    ]
+   },
+   "fp": "67f464a0acef",
+   "rules": 2
+  },
+  "https://jobs.dropbox.com/listing/8494957": {
+   "date": "2026-12-29",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('manager')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'canada'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('program manager')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('program manager')"
+    ]
+   },
+   "fp": "25ca51ca8b20",
+   "rules": 2
+  },
   "https://jobs.dropbox.com/listing/8494967": {
    "date": "2026-12-23",
    "evaluation": {
@@ -170457,6 +170549,37 @@
    "fp": "b2fdff2d9e0e",
    "rules": 2
   },
+  "https://weworkremotely.com/remote-jobs/f5-key-account-manager": {
+   "date": "2026-12-29",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('manager')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('account manager')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('account manager')"
+    ]
+   },
+   "fp": "e7e416b458bb",
+   "rules": 2
+  },
   "https://weworkremotely.com/remote-jobs/fastly-senior-site-reliability-engineer": {
    "date": "2026-12-13",
    "evaluation": {
@@ -175884,6 +176007,36 @@
     ]
    },
    "fp": "1ea0622e83f7",
+   "rules": 2
+  },
+  "https://weworkremotely.com/remote-jobs/uv-cyber-splunk-engineer": {
+   "date": "2026-12-29",
+   "evaluation": {
+    "failed_stages": [
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_YEARS_REQUIRED",
+     "requires 4+ years of experience ('4+ years')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_YEARS_REQUIRED",
+    "primary_reason": "requires 4+ years of experience ('4+ years')",
+    "role": [
+     "pass",
+     "ROLE_DESCRIPTION_MATCH",
+     "generic engineering title ('engineer') with technical description"
+    ]
+   },
+   "fp": "be64d9e3cc8c",
    "rules": 2
   },
   "https://weworkremotely.com/remote-jobs/valsoft-corporation-it-operations-security-manager": {
@@ -184342,10 +184495,10 @@
   }
  },
  "last": {
-  "remotive:cloud": 1798545429.9821703,
-  "remotive:devops": 1798545429.9407642,
-  "remotive:sre": 1798545430.0257204,
-  "wwr": 1798545429.838319
+  "remotive:cloud": 1798573213.7114913,
+  "remotive:devops": 1798573213.641346,
+  "remotive:sre": 1798573213.7877142,
+  "wwr": 1798573213.563668
  },
  "pending": {},
  "seen": {
