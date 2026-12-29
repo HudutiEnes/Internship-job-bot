@@ -37485,6 +37485,37 @@
    "fp": "5e82fdc1279e",
    "rules": 2
   },
+  "https://careers.datadoghq.com/detail/8512461": {
+   "date": "2026-12-29",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('manager')"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'Singapore, Singapore' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('sales')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('sales')"
+    ]
+   },
+   "fp": "c2675b78f2e1",
+   "rules": 2
+  },
   "https://databricks.com/company/careers/open-positions/job": {
    "date": "2026-12-13",
    "evaluation": {
@@ -49418,7 +49449,7 @@
    "rules": 2
   },
   "https://job-boards.greenhouse.io/dept/jobs/8302821": {
-   "date": "2026-12-13",
+   "date": "2026-12-29",
    "evaluation": {
     "failed_stages": [
      "role",
@@ -49445,7 +49476,7 @@
      "non-technical title ('marketing')"
     ]
    },
-   "fp": "bac9d9f1725c",
+   "fp": "6ccc8b9dba57",
    "rules": 2
   },
   "https://job-boards.greenhouse.io/dept/jobs/8315624": {
@@ -129773,6 +129804,36 @@
    "fp": "9d5f04353673",
    "rules": 2
   },
+  "https://jobs.ashbyhq.com/snowflake/38c3c584-a906-496a-baad-18001788a44a": {
+   "date": "2026-12-29",
+   "evaluation": {
+    "failed_stages": [
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'IL-Tel Aviv-MSO' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_SENIOR_TITLE",
+    "primary_reason": "senior-level title ('senior')",
+    "role": [
+     "pass",
+     "ROLE_DESCRIPTION_MATCH",
+     "generic engineering title ('engineer') with technical description"
+    ]
+   },
+   "fp": "3f6d6c17d4d8",
+   "rules": 2
+  },
   "https://jobs.ashbyhq.com/snowflake/39edc34d-fe15-47f5-a785-f527074362ba": {
    "date": "2026-12-13",
    "evaluation": {
@@ -184281,10 +184342,10 @@
   }
  },
  "last": {
-  "remotive:cloud": 1798516393.7554326,
-  "remotive:devops": 1798516393.7013268,
-  "remotive:sre": 1798516393.7999275,
-  "wwr": 1798516393.6036227
+  "remotive:cloud": 1798545429.9821703,
+  "remotive:devops": 1798545429.9407642,
+  "remotive:sre": 1798545430.0257204,
+  "wwr": 1798545429.838319
  },
  "pending": {},
  "seen": {
