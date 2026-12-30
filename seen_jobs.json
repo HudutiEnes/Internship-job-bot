@@ -171729,6 +171729,37 @@
    "fp": "8ef80d99a4e1",
    "rules": 2
   },
+  "https://weworkremotely.com/remote-jobs/keeper-security-community-manager": {
+   "date": "2026-12-30",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('manager')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('community manager')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('community manager')"
+    ]
+   },
+   "fp": "8a4c10846d62",
+   "rules": 2
+  },
   "https://weworkremotely.com/remote-jobs/keeper-security-deal-desk-analyst": {
    "date": "2026-12-13",
    "evaluation": {
@@ -176607,6 +176638,36 @@
     ]
    },
    "fp": "d7aa7e7c69d0",
+   "rules": 2
+  },
+  "https://weworkremotely.com/remote-jobs/zscaler-transformation-architect-northern-europe": {
+   "date": "2026-12-30",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('architect')"
+    ],
+    "location": [
+     "review",
+     "LOC_EUROPE_REMOTE_UNVERIFIED",
+     "Europe/EMEA remote; no restriction found in the description, verify before applying"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_NO_TECH_SIGNAL",
+    "primary_reason": "description has little technical content (4 target skills)",
+    "role": [
+     "fail",
+     "ROLE_NO_TECH_SIGNAL",
+     "description has little technical content (4 target skills)"
+    ]
+   },
+   "fp": "1fb661e4c504",
    "rules": 2
   },
   "https://www.coinbase.com/careers/positions/6784618": {
@@ -184677,10 +184738,10 @@
   }
  },
  "last": {
-  "remotive:cloud": 1798573213.7114913,
-  "remotive:devops": 1798573213.641346,
-  "remotive:sre": 1798573213.7877142,
-  "wwr": 1798592880.0247808
+  "remotive:cloud": 1798618408.9517615,
+  "remotive:devops": 1798618408.8842816,
+  "remotive:sre": 1798618409.0073447,
+  "wwr": 1798618408.8029795
  },
  "pending": {},
  "seen": {
