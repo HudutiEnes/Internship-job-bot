@@ -25402,6 +25402,36 @@
    "fp": "9a0768a8a008",
    "rules": 2
   },
+  "https://careers.datadoghq.com/detail/7137624": {
+   "date": "2026-12-30",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "unknown",
+     "LEVEL_NEEDS_DESCRIPTION",
+     "no level marker in the title: description needed"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'Denver, Colorado, USA' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('sales')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('sales')"
+    ]
+   },
+   "fp": "bf0faf17a61b",
+   "rules": 2
+  },
   "https://careers.datadoghq.com/detail/7142205": {
    "date": "2026-12-13",
    "evaluation": {
@@ -79783,6 +79813,35 @@
    "fp": "03e02f11c183",
    "rules": 2
   },
+  "https://jobs.ashbyhq.com/PostHog/c4103ffb-e322-469a-9672-bb4587474bfd": {
+   "date": "2026-12-30",
+   "evaluation": {
+    "failed_stages": [
+     "role"
+    ],
+    "level": [
+     "review",
+     "LEVEL_UNSPECIFIED",
+     "no seniority stated in title or description: check the level yourself"
+    ],
+    "location": [
+     "review",
+     "LOC_REMOTE_REGION_UNSTATED",
+     "remote, but neither the title nor the description says which countries are allowed"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('seo')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('seo')"
+    ]
+   },
+   "fp": "f233dfd3dd06",
+   "rules": 2
+  },
   "https://jobs.ashbyhq.com/PostHog/d7d97802-bff0-4b4a-afb2-186f719bc7df": {
    "date": "2026-12-13",
    "evaluation": {
@@ -130684,7 +130743,7 @@
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/44a8bfd1-593c-4024-8745-a01cca587cb6": {
-   "date": "2026-12-13",
+   "date": "2026-12-30",
    "evaluation": {
     "failed_stages": [
      "role",
@@ -130698,8 +130757,8 @@
     ],
     "location": [
      "fail",
-     "LOC_NO_REMOTE_INDICATED",
-     "office location 'US-CA-Dublin' and no remote option indicated"
+     "LOC_ONSITE_OTHER",
+     "onsite role at an inaccessible location ('US-CA-Dublin')"
     ],
     "needs_description": false,
     "outcome": "rejected_role",
@@ -130711,7 +130770,7 @@
      "non-technical title ('product manager')"
     ]
    },
-   "fp": "7b53d2428174",
+   "fp": "71433f55d431",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/45535603-aa9b-4fce-b3ac-6babf38da22b": {
@@ -130745,7 +130804,7 @@
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/46834516-7f0d-4b7d-be43-39c2852a9c83": {
-   "date": "2026-12-13",
+   "date": "2026-12-30",
    "evaluation": {
     "failed_stages": [
      "level",
@@ -130758,8 +130817,8 @@
     ],
     "location": [
      "fail",
-     "LOC_NO_REMOTE_INDICATED",
-     "office location 'US-CA-Dublin' and no remote option indicated"
+     "LOC_ONSITE_OTHER",
+     "onsite role at an inaccessible location ('US-CA-Dublin')"
     ],
     "needs_description": false,
     "outcome": "rejected_level",
@@ -130771,7 +130830,7 @@
      "title names a target role ('software development')"
     ]
    },
-   "fp": "9cab09dc5f6c",
+   "fp": "94215681de41",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/472ec137-a049-4f78-92eb-997d1a63bf7f": {
@@ -131533,7 +131592,7 @@
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/52e81f8c-520b-4f67-b1ca-0af1c08fd7f7": {
-   "date": "2026-12-13",
+   "date": "2026-12-30",
    "evaluation": {
     "failed_stages": [
      "role",
@@ -131547,8 +131606,8 @@
     ],
     "location": [
      "fail",
-     "LOC_NO_REMOTE_INDICATED",
-     "office location 'US-CA-Dublin, US-IL-Chicago-MSO, US-NY-New York, US-CA-Menlo Park, US-WA-Bellevue, US-CO-Denver' and no remote option indicated"
+     "LOC_ONSITE_OTHER",
+     "onsite role at an inaccessible location ('US-CA-Dublin, US-IL-Chicago-MSO, US-NY-New York, US-CO-Denver')"
     ],
     "needs_description": false,
     "outcome": "rejected_role",
@@ -131560,7 +131619,7 @@
      "non-technical title ('account manager')"
     ]
    },
-   "fp": "104fccf77a50",
+   "fp": "094016d8d178",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/52e962ea-554c-4cea-91fa-29bbc32e6bab": {
@@ -132869,7 +132928,7 @@
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/6e59230a-3356-4a4e-9c31-85f59c8b9329": {
-   "date": "2026-12-13",
+   "date": "2026-12-30",
    "evaluation": {
     "failed_stages": [
      "role",
@@ -132896,7 +132955,7 @@
      "non-technical title ('sales')"
     ]
    },
-   "fp": "39678d74b7ce",
+   "fp": "650ce7a8cc93",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/6e96b818-2350-4601-8bdd-7ddd6c4a5f6d": {
@@ -133986,7 +134045,7 @@
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/826a07d2-ed38-4861-9442-8e687d9ba061": {
-   "date": "2026-12-13",
+   "date": "2026-12-30",
    "evaluation": {
     "failed_stages": [
      "role",
@@ -134000,8 +134059,8 @@
     ],
     "location": [
      "fail",
-     "LOC_NO_REMOTE_INDICATED",
-     "office location 'US-CA-Dublin' and no remote option indicated"
+     "LOC_ONSITE_OTHER",
+     "onsite role at an inaccessible location ('US-CA-Dublin')"
     ],
     "needs_description": false,
     "outcome": "rejected_role",
@@ -134013,7 +134072,7 @@
      "non-technical title ('account manager')"
     ]
    },
-   "fp": "9b2748925940",
+   "fp": "4948ea499b20",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/834e9f50-cefa-4266-9e86-31da4e52faaa": {
@@ -134260,7 +134319,7 @@
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/875b5512-fefb-4ffb-9062-d6c6c8655d76": {
-   "date": "2026-12-13",
+   "date": "2026-12-30",
    "evaluation": {
     "failed_stages": [
      "level",
@@ -134273,8 +134332,8 @@
     ],
     "location": [
      "fail",
-     "LOC_NO_REMOTE_INDICATED",
-     "office location 'US-CA-Dublin' and no remote option indicated"
+     "LOC_ONSITE_OTHER",
+     "onsite role at an inaccessible location ('US-CA-Dublin')"
     ],
     "needs_description": false,
     "outcome": "rejected_level",
@@ -134286,7 +134345,7 @@
      "generic engineering title ('security engineer') with technical description"
     ]
    },
-   "fp": "d0f668562cee",
+   "fp": "a133d7992a78",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/87a3a6ce-e7a2-4ec4-8b25-f17a49beff4d": {
@@ -136022,7 +136081,7 @@
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/a3cce5e4-b67c-49a9-95bd-26915ac3e7f4": {
-   "date": "2026-12-18",
+   "date": "2026-12-30",
    "evaluation": {
     "failed_stages": [
      "role",
@@ -136036,8 +136095,8 @@
     ],
     "location": [
      "fail",
-     "LOC_NO_REMOTE_INDICATED",
-     "office location 'US-CA-Dublin, US-CA-Dublin' and no remote option indicated"
+     "LOC_ONSITE_OTHER",
+     "onsite role at an inaccessible location ('US-CA-Dublin, US-CA-Dublin')"
     ],
     "needs_description": false,
     "outcome": "rejected_role",
@@ -136049,7 +136108,7 @@
      "description has little technical content (1 target skills)"
     ]
    },
-   "fp": "29e80f08a8a3",
+   "fp": "cb38036921a4",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/a4753822-7581-4cf3-8fcc-856f54d684b0": {
@@ -136933,7 +136992,7 @@
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a": {
-   "date": "2026-12-13",
+   "date": "2026-12-30",
    "evaluation": {
     "failed_stages": [
      "location"
@@ -136945,20 +137004,20 @@
     ],
     "location": [
      "fail",
-     "LOC_NO_REMOTE_INDICATED",
-     "office location 'US-CA-Dublin' and no remote option indicated"
+     "LOC_ONSITE_OTHER",
+     "onsite role at an inaccessible location ('US-CA-Dublin')"
     ],
     "needs_description": false,
     "outcome": "rejected_location",
-    "primary_code": "LOC_NO_REMOTE_INDICATED",
-    "primary_reason": "office location 'US-CA-Dublin' and no remote option indicated",
+    "primary_code": "LOC_ONSITE_OTHER",
+    "primary_reason": "onsite role at an inaccessible location ('US-CA-Dublin')",
     "role": [
      "pass",
      "ROLE_DESCRIPTION_MATCH",
      "generic engineering title ('engineer') with technical description"
     ]
    },
-   "fp": "00b26c7770c0",
+   "fp": "0e021e48bbff",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/afaaccae-b713-4432-9c04-cc8b1be52d59": {
@@ -138773,6 +138832,37 @@
     ]
    },
    "fp": "7f2ccb9a8ffc",
+   "rules": 2
+  },
+  "https://jobs.ashbyhq.com/snowflake/d29ea78a-4733-4195-9d4c-9ca622b0e2d1": {
+   "date": "2026-12-30",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'US-CA-Menlo Park, US-IL-Chicago-MSO, US-NY-New York, US-CO-Denver' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('account manager')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('account manager')"
+    ]
+   },
+   "fp": "720f0efcd001",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/d2aebba0-357e-4aae-a785-545ba2d844f5": {
@@ -141016,7 +141106,7 @@
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/fc98783b-7f20-4885-a6e1-bea215e65dbf": {
-   "date": "2026-12-13",
+   "date": "2026-12-30",
    "evaluation": {
     "failed_stages": [
      "role",
@@ -141030,8 +141120,8 @@
     ],
     "location": [
      "fail",
-     "LOC_NO_REMOTE_INDICATED",
-     "office location 'US-CA-Dublin' and no remote option indicated"
+     "LOC_ONSITE_OTHER",
+     "onsite role at an inaccessible location ('US-CA-Dublin')"
     ],
     "needs_description": false,
     "outcome": "rejected_role",
@@ -141043,11 +141133,11 @@
      "non-technical title ('finance')"
     ]
    },
-   "fp": "6362f6e18d53",
+   "fp": "6d43602c0cf9",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/fd243b3a-c1ec-4af9-a829-75bbe961cfe9": {
-   "date": "2026-12-13",
+   "date": "2026-12-30",
    "evaluation": {
     "failed_stages": [
      "role",
@@ -141061,8 +141151,8 @@
     ],
     "location": [
      "fail",
-     "LOC_NO_REMOTE_INDICATED",
-     "office location 'US-CA-Dublin, US-CA-Menlo Park' and no remote option indicated"
+     "LOC_ONSITE_OTHER",
+     "onsite role at an inaccessible location ('US-CA-Dublin, US-CA-Menlo Park')"
     ],
     "needs_description": false,
     "outcome": "rejected_role",
@@ -141074,7 +141164,7 @@
      "description has little technical content (0 target skills)"
     ]
    },
-   "fp": "8eced7fa552d",
+   "fp": "0cc8d3bfdb1e",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/fd40b648-60be-48ae-953d-616a972be561": {
@@ -184955,7 +185045,7 @@
   "remotive:cloud": 1798647745.461665,
   "remotive:devops": 1798647745.3983688,
   "remotive:sre": 1798647745.520634,
-  "wwr": 1798647745.3092444
+  "wwr": 1798669021.630636
  },
  "pending": {},
  "seen": {
