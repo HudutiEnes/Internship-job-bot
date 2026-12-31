@@ -146677,6 +146677,35 @@
    "fp": "c1720ce495fb",
    "rules": 2
   },
+  "https://jobs.dropbox.com/listing/8522670": {
+   "date": "2026-12-31",
+   "evaluation": {
+    "failed_stages": [
+     "location"
+    ],
+    "level": [
+     "unknown",
+     "LEVEL_NEEDS_DESCRIPTION",
+     "no level marker in the title: description needed"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'us'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_location",
+    "primary_code": "LOC_REMOTE_RESTRICTED",
+    "primary_reason": "remote but limited to 'us'",
+    "role": [
+     "pass",
+     "ROLE_TITLE_MATCH",
+     "title names a target role ('infrastructure')"
+    ]
+   },
+   "fp": "f5c65d3cf2bb",
+   "rules": 2
+  },
   "https://jobs.elastic.co/jobs": {
    "date": "2026-12-21",
    "evaluation": {
@@ -185226,7 +185255,7 @@
   "remotive:cloud": 1798739985.853019,
   "remotive:devops": 1798739985.803269,
   "remotive:sre": 1798739985.9082966,
-  "wwr": 1798739985.6999707
+  "wwr": 1798759391.0811794
  },
  "pending": {},
  "seen": {
