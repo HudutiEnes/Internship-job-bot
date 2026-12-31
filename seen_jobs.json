@@ -7456,7 +7456,7 @@
    "rules": 2
   },
   "https://boards.greenhouse.io/cloudflare/jobs/8248907": {
-   "date": "2026-12-13",
+   "date": "2026-12-31",
    "evaluation": {
     "failed_stages": [
      "role",
@@ -7474,15 +7474,15 @@
     ],
     "needs_description": false,
     "outcome": "rejected_role",
-    "primary_code": "ROLE_EXCLUDED_TITLE",
-    "primary_reason": "non-technical title ('analyst')",
+    "primary_code": "ROLE_TITLE_ONLY",
+    "primary_reason": "no technical keyword in the title and no entry-level marker (description not read)",
     "role": [
      "fail",
-     "ROLE_EXCLUDED_TITLE",
-     "non-technical title ('analyst')"
+     "ROLE_TITLE_ONLY",
+     "no technical keyword in the title and no entry-level marker (description not read)"
     ]
    },
-   "fp": "0c3f7ec88e70",
+   "fp": "1453e55d7060",
    "rules": 2
   },
   "https://boards.greenhouse.io/cloudflare/jobs/8250155": {
@@ -35965,7 +35965,7 @@
    "rules": 2
   },
   "https://careers.datadoghq.com/detail/8443478": {
-   "date": "2026-12-13",
+   "date": "2026-12-31",
    "evaluation": {
     "failed_stages": [
      "role",
@@ -35978,8 +35978,8 @@
     ],
     "location": [
      "fail",
-     "LOC_REMOTE_RESTRICTED",
-     "remote but limited to 'netherlands'"
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'Amsterdam, The Netherlands' and no remote option indicated"
     ],
     "needs_description": false,
     "outcome": "rejected_role",
@@ -35991,7 +35991,7 @@
      "non-technical title ('sales')"
     ]
    },
-   "fp": "3d0367224e0f",
+   "fp": "821caae1151a",
    "rules": 2
   },
   "https://careers.datadoghq.com/detail/8444707": {
@@ -45388,6 +45388,37 @@
     ]
    },
    "fp": "75af5bd4c2d8",
+   "rules": 2
+  },
+  "https://job-boards.greenhouse.io/canonical/jobs/8523244": {
+   "date": "2026-12-31",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'apac'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('hr generalist')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('hr generalist')"
+    ]
+   },
+   "fp": "1b52051519ff",
    "rules": 2
   },
   "https://job-boards.greenhouse.io/contentful/jobs/8193675": {
@@ -157360,6 +157391,36 @@
    "fp": "6a9db1d023e9",
    "rules": 2
   },
+  "https://n26.com/en-eu/careers/positions/8500585": {
+   "date": "2026-12-31",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "unknown",
+     "LEVEL_NEEDS_DESCRIPTION",
+     "no level marker in the title: description needed"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'Madrid' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_TITLE_ONLY",
+    "primary_reason": "no technical keyword in the title and no entry-level marker (description not read)",
+    "role": [
+     "fail",
+     "ROLE_TITLE_ONLY",
+     "no technical keyword in the title and no entry-level marker (description not read)"
+    ]
+   },
+   "fp": "76058468141b",
+   "rules": 2
+  },
   "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177": {
    "date": "2026-12-14",
    "evaluation": {
@@ -173349,6 +173410,36 @@
    "fp": "d0acc29bcd2e",
    "rules": 2
   },
+  "https://weworkremotely.com/remote-jobs/nvidia-senior-devops-engineer-robotics-simulation": {
+   "date": "2026-12-31",
+   "evaluation": {
+    "failed_stages": [
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'canada'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_SENIOR_TITLE",
+    "primary_reason": "senior-level title ('senior')",
+    "role": [
+     "pass",
+     "ROLE_TITLE_MATCH",
+     "title names a target role ('devops')"
+    ]
+   },
+   "fp": "ffbc0926b158",
+   "rules": 2
+  },
   "https://weworkremotely.com/remote-jobs/nvidia-senior-distributed-software-engineer-golang-dgx-cloud": {
    "date": "2026-12-24",
    "evaluation": {
@@ -173377,6 +173468,36 @@
     ]
    },
    "fp": "4b519d3c9ae0",
+   "rules": 2
+  },
+  "https://weworkremotely.com/remote-jobs/nvidia-senior-infrastructure-engineer-kubernetes-platform-eda": {
+   "date": "2026-12-31",
+   "evaluation": {
+    "failed_stages": [
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_REMOTE_RESTRICTED",
+     "remote but limited to 'usa'"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_level",
+    "primary_code": "LEVEL_SENIOR_TITLE",
+    "primary_reason": "senior-level title ('senior')",
+    "role": [
+     "pass",
+     "ROLE_TITLE_MATCH",
+     "title names a target role ('infrastructure')"
+    ]
+   },
+   "fp": "87f3c36f4e5c",
    "rules": 2
   },
   "https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud": {
@@ -185102,10 +185223,10 @@
   }
  },
  "last": {
-  "remotive:cloud": 1798711513.2184436,
-  "remotive:devops": 1798711513.1858451,
-  "remotive:sre": 1798711513.2485416,
-  "wwr": 1798711513.1139379
+  "remotive:cloud": 1798739985.853019,
+  "remotive:devops": 1798739985.803269,
+  "remotive:sre": 1798739985.9082966,
+  "wwr": 1798739985.6999707
  },
  "pending": {},
  "seen": {
