@@ -134410,7 +134410,7 @@
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/88a70f56-834d-44d4-add8-e36b739e5495": {
-   "date": "2026-12-13",
+   "date": "2026-12-31",
    "evaluation": {
     "failed_stages": [
      "location"
@@ -134435,7 +134435,7 @@
      "generic engineering title ('engineer') with technical description"
     ]
    },
-   "fp": "c4062088322e",
+   "fp": "d740ca42208a",
    "rules": 2
   },
   "https://jobs.ashbyhq.com/snowflake/88d996f4-08db-407c-8859-ca7912e59fbc": {
@@ -185042,10 +185042,10 @@
   }
  },
  "last": {
-  "remotive:cloud": 1798647745.461665,
-  "remotive:devops": 1798647745.3983688,
-  "remotive:sre": 1798647745.520634,
-  "wwr": 1798669021.630636
+  "remotive:cloud": 1798685619.787342,
+  "remotive:devops": 1798685619.7392328,
+  "remotive:sre": 1798685619.8475204,
+  "wwr": 1798685619.624592
  },
  "pending": {},
  "seen": {
