@@ -157420,6 +157420,37 @@
    "fp": "6a9db1d023e9",
    "rules": 2
   },
+  "https://n26.com/en-eu/careers/positions/8500440": {
+   "date": "2027-01-02",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'Berlin' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('product manager')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('product manager')"
+    ]
+   },
+   "fp": "3a1674eb3e39",
+   "rules": 2
+  },
   "https://n26.com/en-eu/careers/positions/8500585": {
    "date": "2026-12-31",
    "evaluation": {
@@ -157448,6 +157479,37 @@
     ]
    },
    "fp": "76058468141b",
+   "rules": 2
+  },
+  "https://n26.com/en-eu/careers/positions/8523740": {
+   "date": "2027-01-02",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "level",
+     "location"
+    ],
+    "level": [
+     "fail",
+     "LEVEL_SENIOR_TITLE",
+     "senior-level title ('senior')"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'Barcelona' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('product manager')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('product manager')"
+    ]
+   },
+   "fp": "3b5596ea32b1",
    "rules": 2
   },
   "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177": {
@@ -185255,7 +185317,7 @@
   "remotive:cloud": 1798834495.8282356,
   "remotive:devops": 1798834495.7850623,
   "remotive:sre": 1798834495.8670428,
-  "wwr": 1798834495.743166
+  "wwr": 1798853125.0797844
  },
  "pending": {},
  "seen": {
