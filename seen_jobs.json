@@ -37362,6 +37362,36 @@
    "fp": "24acaa9dea71",
    "rules": 2
   },
+  "https://careers.datadoghq.com/detail/8501101": {
+   "date": "2027-01-02",
+   "evaluation": {
+    "failed_stages": [
+     "role",
+     "location"
+    ],
+    "level": [
+     "unknown",
+     "LEVEL_NEEDS_DESCRIPTION",
+     "no level marker in the title: description needed"
+    ],
+    "location": [
+     "fail",
+     "LOC_NO_REMOTE_INDICATED",
+     "office location 'Amsterdam, The Netherlands' and no remote option indicated"
+    ],
+    "needs_description": false,
+    "outcome": "rejected_role",
+    "primary_code": "ROLE_EXCLUDED_TITLE",
+    "primary_reason": "non-technical title ('account executive')",
+    "role": [
+     "fail",
+     "ROLE_EXCLUDED_TITLE",
+     "non-technical title ('account executive')"
+    ]
+   },
+   "fp": "738541955681",
+   "rules": 2
+  },
   "https://careers.datadoghq.com/detail/8501791": {
    "date": "2026-12-18",
    "evaluation": {
@@ -185314,10 +185344,10 @@
   }
  },
  "last": {
-  "remotive:cloud": 1798877015.6149197,
-  "remotive:devops": 1798877015.5694504,
-  "remotive:sre": 1798877015.6544185,
-  "wwr": 1798877015.4685452
+  "remotive:cloud": 1798904264.7620587,
+  "remotive:devops": 1798904264.7176976,
+  "remotive:sre": 1798904264.7992957,
+  "wwr": 1798904264.6694825
  },
  "pending": {},
  "seen": {
